@@ -1,0 +1,1001 @@
+﻿CustomerID,FirstName,LastName,Age,Gender,City,State,Occupation,AnnualIncome,CustomerSince,CustomerStatus,CreditScore
+C00001,Ananya,Singh,19,F,Mumbai,Maharashtra,Salaried,1644984.3,2024-02-10,Dormant,678
+C00002,Arjun,Kumar,75,,Kochi,Kerala,Self-employed,544303.54,2018-06-16,ACTIVE,402
+C00003,Ishaan,Joshi,63,F,Jaipur,Rajasthan,Retired,495840.88,2016-04-22,ACTIVE,549
+C00004,Aanya,Nair,33,male,Guntur,Andhra Pradesh,Student,1065459.67,2016-03-02,Dormant,840
+C00005,Aditya,Singh,55,M,Mumbai,Maharashtra,Retired,1142413.44,2019-12-17,Active,786
+C00006,Ishaan,Kumar,44,Other,Chennai,Tamil Nadu,Self-employed,2260398.41,2021-11-24,Closed,337
+C00007,Riya,Rao,45,,Guntur,Andhra Pradesh,Student,1780958.97,2017-10-11,,727
+C00008,Neha,Mishra,0,,Kolkata,West Bengal,Retired,917310.59,2022-05-07,ACTIVE,573
+C00009,Aanya,Gupta,18,Male,Vijayawada,Andhra Pradesh,Salaried,1817436.92,2015-09-04,,745
+C00010,Ishaan,Joshi,21,,Chennai,Tamil Nadu,Retired,2035010.33,2023-10-14,,556
+C00011,Aditya,Rao,71,Male,New Delhi,Delhi,Salaried,1441148.19,2025-01-18,ACTIVE,745
+C00012,Ananya,Kumar,21,Other,Mumbai,Maharashtra,Retired,1159748.31,2015-05-02,,528
+C00013,Vihaan,Das,61, FEMALE ,New Delhi,Delhi,Self-employed,584674.6,2022-11-15,ACTIVE,725
+C00014,Anika,Rao,31,F,Jaipur,Rajasthan,Salaried,306870.4,2020-02-01,Active,766
+,Diya,Verma,60,Male,Jaipur,Rajasthan,Business,2489504.09,2018-05-19,Dormant,870
+C00016,Anika,Patel,58,Female,Chennai,Tamil Nadu,Self-employed,2227446.46,2024-03-06,Dormant ,772
+C00017,Vivaan,Kumar,37,Female,Guntur,Andhra Pradesh,Retired,770117.2,2015-06-03,Dormant,571
+C00018,Diya,Verma,55, FEMALE ,New Delhi,Delhi,Freelancer,138084.95,2015-08-03,active,676
+C00019,Aditya,Verma,38,F,Bengaluru,Karnataka,Freelancer,293472.83,2015-05-11,Active,730
+C00020,Sai,Kumar,150,M,Jaipur,Rajasthan,Freelancer,2437242.06,2016-10-06,Dormant ,551
+C00021,Arjun,Reddy,37,F,Pune,Maharashtra,Salaried,886454.58,2014-10-25,Closed,579
+C00022,Vihaan,Mishra,-4,F,New Delhi,Delhi,Salaried,1068520.37,2018-08-23,,396
+C00023,Reyansh,Gupta,43,,Kolkata,West Bengal,Freelancer,1448393.99,2014-04-26,Dormant,394
+C00024,Reyansh,Gupta,78,male,Hyderabad,Telangana,Salaried,2202209.01,2021-02-05,Dormant,359
+C00025,Reyansh,Patel,69,Other,Chennai,Tamil Nadu,Freelancer,1234291.67,2021-11-07,Active,508
+C00026,Aditya,Reddy,60,Male,Kolkata,West Bengal,Retired,1218386.29,2023-06-29,ACTIVE,663
+C00027,Sai,Naidu,38,Male,Guntur,Andhra Pradesh,Retired,140049.46,2020-03-18,active,603
+C00028,Aditya,Reddy,29,male,Chennai,Tamil Nadu,Business,845433.93,2024-01-08,Dormant ,561
+C00029,Aanya,Naidu,80,,Kochi,Kerala,Student,878589.38,2022-11-27,Dormant,793
+C00030,Arjun,Singh,67,Female,Chennai,Tamil Nadu,Freelancer,841305.84,,Active,554
+C00031,Saanvi,Reddy,0,male,Ahmedabad,Gujarat,Business,2007436.81,2022-12-06,Dormant ,792
+C00032,Priya,Verma,33,M,Vijayawada,Andhra Pradesh,Freelancer,244553.3,2019-01-02,Dormant,588
+C00033,Diya,Mishra,0,M,Hyderabad,Telangana,Freelancer,1886751.09,2014-10-12,ACTIVE,844
+C00034,Aanya,Naidu,150, FEMALE ,Kolkata,West Bengal,Salaried,1981155.18,2016-09-03,Closed,707
+C00035,Aadhya,Mishra,67,,Mumbai,Maharashtra,Salaried,296696.46,2014-02-01,Closed,814
+C00036,Reyansh,Kumar,19,,Mumbai,Maharashtra,Retired,389981.75,2025-09-03,active,814
+C00037,Vivaan,Verma,57,F,Bengaluru,Karnataka,Freelancer,1484872.19,2025-08-30,,803
+C00038,Ira,Patel,20,,Ahmedabad,Gujarat,Self-employed,1330732.28,2016-05-06,Closed,576
+C00039,Ira,Nair,27,M,Kochi,Kerala,Student,693267.33,2020-10-23,Dormant ,743
+C00040,Vivaan,Joshi,65,Other,Kochi,Kerala,Retired,708062.31,2022-06-16,Dormant,508
+C00041,Vivaan,Das,77,F,Jaipur,Rajasthan,Salaried,2367688.5,2021-09-25,Dormant ,low
+C00042,Aadhya,Chowdhury,19, FEMALE ,Bengaluru,Karnataka,Student,2193374.38,2020-06-30,,547
+C00043,Ira,Sharma,61,male,Hyderabad,Telangana,Student,1234835.39,2022-04-22,ACTIVE,311
+C00044,Kavya,Das,41, FEMALE ,Guntur,Andhra Pradesh,Self-employed,1031326.18,2018-03-02,Dormant,599
+C00045,Diya,Sharma,62,,Pune,Maharashtra,Business,1377467.26,2020-12-02,ACTIVE,367
+C00046,Aditya,Rao,58,Other,Ahmedabad,Gujarat,Student,2009498.5,2015-09-17,Dormant ,867
+C00047,Aadhya,Singh,37,F,Pune,Maharashtra,Retired,1033782.3,2017-01-03,Dormant ,318
+C00048,Priya,Sharma,68,F,Guntur,Andhra Pradesh,Business,2250309.66,2016-04-24,ACTIVE,419
+C00049,Aarav,Naidu,71,male,Jaipur,Rajasthan,Freelancer,1562966.65,2018-02-12,Closed,365
+C00050,Vivaan,Patel,80,M,Vijayawada,Andhra Pradesh,Salaried,596532.92,2015-06-07,Dormant,801
+C00051,Ananya,Joshi,80,F,Kolkata,West Bengal,Self-employed,1703385.47,2019-03-08,Closed,729
+C00052,Meera,Singh,150,,Kochi,Kerala,Salaried,1842574.94,2015-12-05,active,741
+C00053,Meera,Naidu,75,Other,Kolkata,West Bengal,Self-employed,1308191.07,2017-07-13,Dormant ,895
+C00054,Aadhya,Nair,73,male,Jaipur,Rajasthan,Retired,328853.61,2016-06-16,Dormant ,812
+C00055,Reyansh,Mishra,28,male,Kochi,Kerala,Retired,914130.5,2019-03-03,ACTIVE,389
+C00056,Vihaan,Iyer,74,,Chennai,Tamil Nadu,Student,395669.03,2016-01-05,Active,832
+C00057,Vivaan,Sharma,32,Other,Kolkata,West Bengal,Business,1278971.46,2019-01-09,,509
+C00058,Neha,Nair,24,Other,Guntur,Andhra Pradesh,Salaried,163709.88,2014-09-30,,410
+C00059,Ira,Iyer,58,M,Vijayawada,Andhra Pradesh,Freelancer,1940692.94,2023-02-06,Dormant,526
+C00060,Aanya,Naidu,76,Male,Guntur,Andhra Pradesh,Student,717064.57,2017-11-11,Dormant,614
+C00061,Kavya,Nair,41,Male,Pune,Maharashtra,Student,1739673.27,2020-09-03,Dormant,643
+C00062,Reyansh,Singh,40, FEMALE ,New Delhi,Delhi,Self-employed,134484.09,2016-11-19,active,772
+C00063,Arjun,Nair,32,,Pune,Maharashtra,Salaried,1069896.01,2017-10-17,Closed,751
+C00064,Saanvi,Singh,53,F,Jaipur,Rajasthan,Business,1512988.34,2024-09-13,Dormant ,612
+C00065,Arjun,Naidu,38,Other,Kochi,Kerala,Freelancer,641584.26,2019-09-19,Dormant ,479
+C00066,Saanvi,Reddy,52,,Vijayawada,Andhra Pradesh,Student,186821.5,2022-12-24,Closed,885
+C00067,Vivaan,Mishra,42, FEMALE ,Jaipur,Rajasthan,Salaried,2258287.75,2014-01-05,ACTIVE,1200
+C00068,Diya,Singh,40, FEMALE ,Vijayawada,Andhra Pradesh,Self-employed,552804.66,2020-05-13,Dormant,361
+C00069,Aditya,Verma,40, FEMALE ,Vijayawada,Andhra Pradesh,Freelancer,2061951.83,2014-01-09,ACTIVE,899
+C00070,Saanvi,Patel,33,M,Vijayawada,Andhra Pradesh,Retired,2189850.25,2025-07-03,Dormant ,623
+C00071,Riya,Sharma,33,,Jaipur,Rajasthan,Salaried,2422153.99,2023-08-05,,768
+C00072,Vihaan,Iyer,33,M,Guntur,Andhra Pradesh,Business,1497601.85,2016-05-14,,460
+C00073,Meera,Rao,36,Female,Ahmedabad,Gujarat,Retired,625708.94,2023-08-07,Active,642
+C00074,Ishaan,Gupta,26,Male,Ahmedabad,Gujarat,Freelancer,661132.28,2017-02-08,ACTIVE,732
+C00075,Priya,Mishra,55,male,Mumbai,Maharashtra,Student,1998945.2,2020-01-22,ACTIVE,820
+C00076,Vihaan,Naidu,28, FEMALE ,Kolkata,West Bengal,Self-employed,1590364.04,2023-12-25,active,672
+C00077,Aarav,Sharma,34,M,Jaipur,Rajasthan,Self-employed,1487640.47,2017-11-25,Active,649
+C00078,Aadhya,Joshi,24, FEMALE ,Hyderabad,Telangana,Business,652637.66,2025-05-03,Closed,550
+C00079,Arjun,Verma,23,F,New Delhi,Delhi,Self-employed,185198.56,2016-02-25,Active,899
+C00080,Saanvi,Kumar,61,,Kochi,Kerala,Salaried,1485405.96,2017-09-05,active,351
+C00081,Ira,Chowdhury,24,M,Chennai,Tamil Nadu,Business,1885176.21,2016-07-30,active,449
+C00082,Riya,Chowdhury,69,M,Kochi,Kerala,Student,811429.28,2021-01-05,Active,447
+C00083,Ishaan,Nair,25,Female,Pune,Maharashtra,Freelancer,1857228.29,2017-08-05,Dormant,511
+C00084,Meera,Rao,48,Male,Pune,Maharashtra,Business,2492169.36,2014-06-07,Dormant,535
+C00085,Anika,Naidu,35, FEMALE ,New Delhi,Delhi,Retired,150595.52,2020-12-04,ACTIVE,590
+C00086,Aanya,Singh,60,,Kolkata,West Bengal,Self-employed,2271715.68,2016-08-16,Dormant,730
+C00087,Vivaan,Patel,150,Other,Hyderabad,Telangana,Student,915689.95,31/13/2021,Closed,681
+C00088,Ishaan,Verma,73,Male,Pune,Maharashtra,Business,1448562.31,2019-10-09,,347
+C00089,Riya,Rao,83,M,Kolkata,West Bengal,Business,1458733.26,2014-06-22,Active,453
+C00090,Kavya,Nair,27,M,Vijayawada,Andhra Pradesh,Self-employed,1801794.59,2021-01-06,Dormant,861
+C00091,Ishaan,Rao,42,,Vijayawada,Andhra Pradesh,Student,1419594.46,2021-05-23,Dormant ,478
+C00092,Vihaan,Das,44,male,New Delhi,Delhi,Self-employed,1825898.53,2022-04-27,Dormant ,331
+C00093,Anika,Iyer,80,F,Vijayawada,Andhra Pradesh,Freelancer,1140644.84,2024-01-29,Active,528
+C00094,Arjun,Patel,18,Other,Kochi,Kerala,Business,1780432.31,2019-01-20,active,445
+C00095,Arjun,Gupta,36,Female,Vijayawada,Andhra Pradesh,Student,176556.28,,Dormant ,300
+C00096,Saanvi,Joshi,65,M,Hyderabad,Telangana,Retired,728707.62,2017-07-13,Dormant,855
+C00097,Aditya,Nair,68, FEMALE ,Jaipur,Rajasthan,Salaried,1176811.49,2025-08-28,ACTIVE,327
+C00098,Vihaan,Sharma,35,Male,Guntur,Andhra Pradesh,Salaried,"1,2,3,000",2017-02-02,Dormant ,427
+C00099,Ananya,Sharma,61, FEMALE ,New Delhi,Delhi,Salaried,1955363.4,2024-06-12,,792
+C00100,Kavya,Naidu,38,Female,Kochi,Kerala,Retired,1119210.52,2022-07-21,,524
+C00101,Vihaan,Kumar,50,M,Pune,Maharashtra,Salaried,995283.58,2018-07-10,,low
+C00102,Neha,Kumar,78,Female,New Delhi,Delhi,Self-employed,1645800.91,2019-06-06,,710
+C00103,Kavya,Patel,81,F,Guntur,Andhra Pradesh,Business,1036718.6,2018-05-07,Active,375
+C00104,Ananya,Iyer,77,,Kolkata,West Bengal,Self-employed,782880.74,2021-09-15,,714
+C00105,Diya,Patel,23, FEMALE ,Pune,Maharashtra,Freelancer,158053.44,2018-04-15,Active,833
+C00106,Diya,Naidu,37,M,New Delhi,Delhi,Salaried,1511801.79,2017-02-28,Closed,899
+C00107,Reyansh,Mishra,60,,Kochi,Kerala,Business,784142.94,2019-04-20,active,900
+C00108,Vihaan,Rao,76,Male,Jaipur,Rajasthan,Student,1032658.37,2019-01-18,Dormant ,664
+C00109,Ananya,Rao,39,Male,Mumbai,Maharashtra,Student,1173830.32,2021-07-05,Dormant ,852
+C00110,Vihaan,Nair,32,,Guntur,Andhra Pradesh,Freelancer,2097012.39,2018-09-10,ACTIVE,692
+C00111,Sai,Sharma,76,Other,Pune,Maharashtra,Self-employed,2205440.22,2021-01-21,active,476
+C00112,Vihaan,Reddy,23,Other,Vijayawada,Andhra Pradesh,Self-employed,1172580.75,2017-01-15,active,356
+C00113,Aanya,Kumar,unknown,Female,Pune,Maharashtra,Self-employed,1564312.5,2018-11-23,ACTIVE,541
+C00114,Kavya,Das,33,male,New Delhi,Delhi,Student,1268605.41,2015-08-18,ACTIVE,868
+C00115,Kavya,Verma,85,F,Pune,Maharashtra,Student,1520964.37,2016-10-19,active,603
+C00116,Vivaan,Rao,81,F,Ahmedabad,Gujarat,Freelancer,1313805.25,2023-12-04,Dormant ,594
+C00117,Anika,Chowdhury,50,Female,Kochi,Kerala,Business,2444701.73,2015-02-02,ACTIVE,729
+C00118,Ira,Iyer,29, FEMALE ,Hyderabad,Telangana,Student,464945.42,2015-04-05,Dormant,620
+C00119,Aanya,Sharma,24,M,Kolkata,West Bengal,Freelancer,1002310.13,2014-05-20,,806
+C00120,Sai,Gupta,64, FEMALE ,Kochi,Kerala,Freelancer,1251068.16,2023-03-05,Closed,620
+C00121,Sai,Rao,50,,Kolkata,West Bengal,Salaried,1482137.09,2025-04-14,Dormant,764
+C00122,Arjun,Rao,51,,Jaipur,Rajasthan,Student,2161080.14,2018-08-04,,677
+C00123,Diya,Nair,50,male,New Delhi,Delhi,Retired,-25000,2017-04-23,ACTIVE,550
+c00124,Aanya,Singh,-4,,Kochi,Kerala,Student,1384442.82,2016-02-20,ACTIVE,882
+C00125,Vihaan,Patel,67, FEMALE ,Mumbai,Maharashtra,Retired,2123532.57,2021-08-07,,757
+C00126,Aarav,Verma,34,Female,Hyderabad,Telangana,Retired,1291023.96,2024-06-11,ACTIVE,706
+C00127,Vihaan,Patel,66,male,Guntur,Andhra Pradesh,Retired,1762550.58,2019-01-05,Closed,801
+C00128,Vivaan,Singh,80,F,Pune,Maharashtra,Retired,926712.91,2021-10-27,Dormant ,521
+C00129,Riya,Naidu,61,Male,Ahmedabad,Gujarat,Student,1801960.37,2022-06-28,Active,361
+C00130,Anika,Reddy,35,M,New Delhi,Delhi,Retired,2006849.98,2025-01-09,Closed,648
+C00131,Diya,Verma,70,Other,Vijayawada,Andhra Pradesh,Salaried,1211608.3,2024-10-24,,643
+C00132,Anika,Mishra,22,Male,Ahmedabad,Gujarat,Business,1971825.5,2020-06-21,Dormant ,870
+C00133,Ananya,Rao,69,Female,New Delhi,Delhi,Business,923396.43,2023-12-22,Active,548
+C00134,Neha,Reddy,80,Male,Guntur,Andhra Pradesh,Salaried,754001.59,2017-10-08,Dormant,774
+C00135,Aadhya,Singh,61,,Kochi,Kerala,Salaried,1852854.21,2020-02-20,Dormant ,398
+C00136,Neha,Rao,76,Male,Jaipur,Rajasthan,Student,875462.13,2023-12-02,active,611
+C00137,Aarav,Chowdhury,79,F,Chennai,Tamil Nadu,Salaried,1616312.77,2020-01-25,Dormant,893
+C00138,Ishaan,Naidu,44,male,Pune,Maharashtra,Student,933931.7,2018-05-20,Dormant ,517
+C00139,Vihaan,Sharma,50,male,Kolkata,West Bengal,Business,491256.25,2016-01-17,Active,540
+C00140,Aarav,Iyer,26,F,Jaipur,Rajasthan,Salaried,1366681.0,2014-08-29,Active,403
+C00141,Reyansh,Gupta,31,M,Pune,Maharashtra,Student,"1,2,3,000",2020-12-25,,497
+C00142,Meera,Chowdhury,32,M,Kochi,Kerala,Freelancer,2072202.8,2022-05-10,Closed,729
+C00143,Neha,Das,56, FEMALE ,Ahmedabad,Gujarat,Student,2012140.24,2020-01-16,active,735
+C00144,Ananya,Chowdhury,46,Other,Chennai,Tamil Nadu,Student,1277676.22,2019-08-02,,753
+C00145,Aadhya,Das,31, FEMALE ,Vijayawada,Andhra Pradesh,Salaried,709847.96,2019-07-30,active,525
+C00146,Anika,Verma,39,male,Chennai,Tamil Nadu,Student,1816519.06,2021-07-30,Dormant,458
+C00147,Diya,Gupta,37,F,Kolkata,West Bengal,Student,1609878.09,2023-03-17,Closed,438
+C00148,Reyansh,Rao,47, FEMALE ,Vijayawada,Andhra Pradesh,Freelancer,1723768.9,2021-02-21,active,643
+C00149,Aadhya,Iyer,58,male,Chennai,Tamil Nadu,Student,1648573.45,2020-03-28,Active,588
+C00150,Aadhya,Patel,81,Male,Guntur,Andhra Pradesh,Business,2197608.68,2020-05-18,Dormant,627
+C00151,Kavya,Rao,29,M,Kochi,Kerala,Self-employed,1093261.76,2023-03-24,Active,666
+C00152,Riya,Singh,42,F,Hyderabad,Telangana,Business,2377257.2,2019-06-30,ACTIVE,647
+C00153,Ananya,Singh,55, FEMALE ,New Delhi,Delhi,Freelancer,592395.46,2023-11-27,Active,770
+C00154,Ishaan,Das,60,Other,Guntur,Andhra Pradesh,Student,2294433.73,2019-05-21,Dormant ,864
+C00155,Aanya,Iyer,77,M,Jaipur,Rajasthan,Salaried,2479840.22,2020-02-16,active,356
+C00156,Diya,Mishra,65,F,New Delhi,Delhi,Retired,821492.07,2022-08-28,,310
+C00157,Kavya,Reddy,46,Female,New Delhi,Delhi,Business,170881.9,2025-08-30,Dormant,-50
+C00158,Anika,Reddy,41,Female,Hyderabad,Telangana,Salaried,2262901.08,2025-05-28,Dormant ,694
+C00159,Aadhya,Nair,57,F,Jaipur,Rajasthan,Retired,1023827.33,2023-02-22,ACTIVE,545
+C00160,Saanvi,Gupta,81, FEMALE ,Ahmedabad,Gujarat,Freelancer,992161.6,2021-09-13,Active,853
+C00161,Reyansh,Das,63,F,Ahmedabad,Gujarat,Business,404597.33,2024-10-09,Active,583
+C00162,Arjun,Nair,67,Female,Guntur,Andhra Pradesh,Business,1863405.02,2019-08-09,Closed,560
+C00163,Priya,Iyer,19, FEMALE ,Chennai,Tamil Nadu,Business,219691.47,2023-01-31,Closed,690
+C00164,Aanya,Joshi,61,Male,Hyderabad,Telangana,Business,973525.53,2020-12-09,Active,532
+C00165,Reyansh,Patel,85,male,Mumbai,Maharashtra,Retired,1511905.81,2020-11-12,active,679
+C00166,Anika,Naidu,69,Male,Chennai,Tamil Nadu,Freelancer,297161.45,2015-02-17,Dormant,689
+C00167,Aadhya,Nair,51,Other,Jaipur,Rajasthan,Self-employed,1510987.95,2014-02-28,Active,736
+C00168,Anika,Joshi,69,male,Guntur,Andhra Pradesh,Salaried,349276.18,2023-09-19,ACTIVE,493
+C00169,Sai,Naidu,71,male,Guntur,Andhra Pradesh,Retired,2396423.43,2022-02-07,Dormant,862
+C00170,Aditya,Reddy,58,F,Guntur,Andhra Pradesh,Salaried,1255660.14,2020-11-02,Dormant ,
+C00171,Aarav,Mishra,49,F,Kochi,Kerala,Retired,1560655.12,2023-11-05,Dormant,408
+C00172,Anika,Singh,24,F,Vijayawada,Andhra Pradesh,Retired,785124.57,2021-10-21,Active,448
+C00173,Ishaan,Joshi,76,male,Ahmedabad,Gujarat,Self-employed,928635.17,2018-10-21,Active,616
+C00174,Aditya,Naidu,71,F,Hyderabad,Telangana,Business,535251.72,2023-05-06,Dormant,666
+C00175,Priya,Sharma,85,F,New Delhi,Delhi,Student,2167112.87,2019-07-16,Dormant,607
+C00176,Saanvi,Naidu,85,Other,Mumbai,Maharashtra,Freelancer,394505.58,2016-06-29,Active,670
+C00177,Vihaan,Naidu,57,F,Kolkata,West Bengal,Business,1950154.26,2015-12-07,Dormant ,381
+C00178,Saanvi,Singh,67,male,Bengaluru,Karnataka,Student,1253443.38,2024-10-26,ACTIVE,699
+C00179,Vihaan,Iyer,37,,Jaipur,Rajasthan,Business,1328958.29,31/13/2021,Dormant,485
+C00180,Riya,Naidu,84,M,Guntur,Andhra Pradesh,Salaried,1073579.42,2015-12-21,Dormant ,685
+C00181,Arjun,Singh,69,M,Vijayawada,Andhra Pradesh,Self-employed,1207177.66,2018-10-15,,342
+C00182,Sai,Das,63,,Ahmedabad,Gujarat,Business,"1,2,3,000",2023-06-11,active,347
+c00183,Aditya,Das,82,M,Kolkata,West Bengal,Freelancer,326915.5,2024-04-20,Active,615
+C00184,Reyansh,Iyer,40,M,Bengaluru,Karnataka,Retired,576138.03,2024-08-04,Dormant ,461
+C00185,Vivaan,Rao,37, FEMALE ,Mumbai,Maharashtra,Student,767151.0,2021-11-11,ACTIVE,732
+C00186,Saanvi,Das,50,,Guntur,Andhra Pradesh,Retired,1782399.98,2022-06-17,Dormant ,434
+C00187,Anika,Rao,57, FEMALE ,Mumbai,Maharashtra,Salaried,804878.75,2022-09-17,Closed,782
+C00188,Sai,Rao,57,,Ahmedabad,Gujarat,Student,230728.17,2017-05-22,Dormant ,741
+C00189,Aarav,Verma,56,F,Hyderabad,Telangana,Salaried,657028.92,2018-07-16,,349
+C00190,Arjun,Das,66,F,Mumbai,Maharashtra,Self-employed,1970981.06,2022-10-28,Dormant,849
+C00191,Saanvi,Singh,75,Other,Jaipur,Rajasthan,Business,1397115.59,2015-02-02,ACTIVE,824
+C00192,Aarav,Iyer,67, FEMALE ,Ahmedabad,Gujarat,Freelancer,1709695.36,2017-12-28,Dormant,1200
+C00193,Saanvi,Rao,44,F,New Delhi,Delhi,Salaried,1615181.89,2020-06-18,ACTIVE,
+C00194,Saanvi,Gupta,64,male,Ahmedabad,Gujarat,Salaried,1916977.98,2015-11-14,Closed,337
+C00195,Ananya,Patel,29,F,Vijayawada,Andhra Pradesh,Student,2060833.33,2023-02-25,,874
+C00196,Aanya,Chowdhury,79,Male,Guntur,Andhra Pradesh,Business,2353255.04,2020-03-29,active,763
+C00197,Anika,Kumar,43,Other,Ahmedabad,Gujarat,Business,131987.28,2016-08-12,,690
+C00198,Sai,Patel,62,male,Chennai,Tamil Nadu,Business,344305.72,2020-03-17,,643
+C00199,Arjun,Sharma,65,Other,Ahmedabad,Gujarat,Freelancer,245631.33,2022-03-14,Dormant ,825
+C00200,Ishaan,Naidu,76,M,Hyderabad,Telangana,Student,377578.05,2017-06-06,ACTIVE,798
+C00201,Reyansh,Iyer,72,F,New Delhi,Delhi,Student,2256601.73,2015-07-30,active,895
+C00202,Vivaan,Reddy,37,F,Kolkata,West Bengal,Salaried,1119382.59,2014-06-12,Dormant ,324
+C00203,Ishaan,Patel,64,,Pune,Maharashtra,Freelancer,1450902.35,2017-12-12,Active,605
+C00204,Riya,Verma,66,M,Guntur,Andhra Pradesh,Retired,1379733.0,2016-10-02,Dormant,778
+C00205,Ira,Iyer,85,male,New Delhi,Delhi,Business,1912686.22,2024-07-15,active,397
+C00206,Ananya,Singh,45,F,Hyderabad,Telangana,Self-employed,2473206.08,2014-05-06,Dormant,357
+C00207,Sai,Gupta,48,male,Guntur,Andhra Pradesh,Freelancer,1995420.96,2018-12-15,Dormant ,602
+C00208,Sai,Joshi,24,F,Jaipur,Rajasthan,Student,1886948.03,2022-07-12,Active,887
+C00209,Ananya,Chowdhury,40,F,Guntur,Andhra Pradesh,Salaried,2433709.01,2021-10-10,Dormant,577
+C00210,Aadhya,Patel,54,Female,Guntur,Andhra Pradesh,Student,570446.77,2023-06-19,,548
+C00211,Aarav,Patel,71,male,Bengaluru,Karnataka,Retired,1173671.84,2025-05-14,,692
+C00212,Aarav,Iyer,77,Male,Kolkata,West Bengal,Salaried,325525.94,2018-01-26,active,420
+C00213,Diya,Nair,29,M,Hyderabad,Telangana,Retired,237218.07,2014-01-20,,755
+C00214,Ananya,Joshi,39,M,Ahmedabad,Gujarat,Freelancer,1136890.05,2015-02-08,,633
+,Aadhya,Joshi,79,Female,Kochi,Kerala,Freelancer,1480491.42,2016-11-14,Dormant,741
+C00216,Neha,Das,72,Other,Hyderabad,Telangana,Freelancer,1205598.05,2024-12-13,Dormant,656
+C00217,Vihaan,Reddy,67, FEMALE ,Guntur,Andhra Pradesh,Retired,2197685.81,2022-08-06,Dormant,834
+C00218,Sai,Verma,72, FEMALE ,Chennai,Tamil Nadu,Self-employed,1612137.0,2018-06-07,Dormant,530
+C00219,Kavya,Chowdhury,84,Other,Jaipur,Rajasthan,Freelancer,1987289.41,2024-07-08,ACTIVE,634
+C00220,Ananya,Rao,21,male,Guntur,Andhra Pradesh,Salaried,288174.57,2019-05-15,ACTIVE,846
+C00221,Kavya,Naidu,23,Female,New Delhi,Delhi,Freelancer,362974.58,2022-05-07,Closed,421
+C00222,Ira,Sharma,66,,Guntur,Andhra Pradesh,Retired,520897.18,2021-10-12,Active,662
+C00223,Aanya,Das,73, FEMALE ,Kolkata,West Bengal,Retired,1340890.5,2022-12-10,Closed,686
+C00224,Priya,Verma,42,F,Kochi,Kerala,Self-employed,1828640.2,2020-04-01,ACTIVE,884
+C00225,Riya,Kumar,35,Female,New Delhi,Delhi,Retired,1396025.62,2018-09-03,Closed,677
+C00226,Vivaan,Verma,47,male,Kolkata,West Bengal,Retired,1873505.05,2017-06-28,active,440
+C00227,Aadhya,Nair,24,male,Chennai,Tamil Nadu,Salaried,2490600.53,2024-04-27,Dormant,605
+C00228,Diya,Iyer,81,Other,Vijayawada,Andhra Pradesh,Retired,940496.16,2024-01-03,Dormant,664
+C00229,Ira,Naidu,57,F,Pune,Maharashtra,Business,1099086.66,2017-10-17,Closed,673
+C00230,Sai,Naidu,35,F,Ahmedabad,Gujarat,Salaried,479789.95,2019-07-09,ACTIVE,853
+C00231,Meera,Chowdhury,61, FEMALE ,Chennai,Tamil Nadu,Salaried,817233.34,2015-03-03,Dormant,372
+C00232,Aarav,Kumar,45,F,Guntur,Andhra Pradesh,Freelancer,280456.26,2021-04-02,Active,742
+C00233,Diya,Singh,36,Other,Kolkata,West Bengal,Salaried,1827510.05,,active,337
+C00234,Priya,Naidu,50,Male,Vijayawada,Andhra Pradesh,Self-employed,2493385.48,2023-06-20,Dormant ,718
+C00235,Riya,Sharma,26,male,New Delhi,Delhi,Retired,1989198.2,2023-09-21,Active,387
+C00236,Kavya,Gupta,64,F,Bengaluru,Karnataka,Student,1446912.12,2016-12-30,ACTIVE,769
+C00237,Ira,Naidu,18,Other,Kolkata,West Bengal,Retired,555040.12,2018-04-15,Active,747
+c00238,Arjun,Kumar,57, FEMALE ,Jaipur,Rajasthan,Freelancer,2008363.0,2014-06-17,active,501
+C00239,Diya,Iyer,32, FEMALE ,Chennai,Tamil Nadu,Business,372147.96,unknown,ACTIVE,666
+C00240,Aditya,Rao,70, FEMALE ,Chennai,Tamil Nadu,Retired,767220.37,2024-10-25,active,607
+C00241,Neha,Reddy,45,Female,Mumbai,Maharashtra,Freelancer,250012.04,2014-08-20,Active,573
+C00242,Kavya,Rao,72,M,Vijayawada,Andhra Pradesh,Retired,122623.17,2018-07-18,ACTIVE,829
+C00243,Vivaan,Kumar,64,Male,Ahmedabad,Gujarat,Salaried,1056743.14,2020-07-26,Dormant,637
+C00244,Diya,Mishra,44, FEMALE ,Vijayawada,Andhra Pradesh,Student,1336905.12,2023-11-27,Active,833
+C00245,Meera,Mishra,57,M,Vijayawada,Andhra Pradesh,Freelancer,1744658.41,2022-09-22,Active,811
+C00246,Ira,Rao,40,M,Jaipur,Rajasthan,Student,1210743.81,2021-12-31,,736
+C00247,Vihaan,Patel,43,,Chennai,Tamil Nadu,Self-employed,201249.71,2025-08-02,,538
+C00248,Anika,Rao,67,M,Ahmedabad,Gujarat,Salaried,1628420.39,2017-03-24,Dormant,483
+C00249,Ishaan,Gupta,73,Other,Mumbai,Maharashtra,Freelancer,1388342.22,2025-08-14,Dormant ,366
+C00250,Aarav,Sharma,84,Male,Vijayawada,Andhra Pradesh,Freelancer,1362059.03,2015-05-05,Active,823
+C00251,Priya,Naidu,71,Other,Kochi,Kerala,Freelancer,2476574.76,2015-06-05,Dormant ,575
+C00252,Vivaan,Joshi,83,Female,Pune,Maharashtra,Salaried,1961549.26,2018-08-24,,665
+C00253,Arjun,Naidu,54,male,Mumbai,Maharashtra,Salaried,N/A,,Dormant ,676
+C00254,Vivaan,Patel,64,male,Guntur,Andhra Pradesh,Retired,338478.83,2015-01-04,Dormant,689
+C00255,Vivaan,Singh,31,Male,Ahmedabad,Gujarat,Retired,319262.0,2022-07-15,Dormant ,674
+C00256,Kavya,Verma,41,,Hyderabad,Telangana,Freelancer,757405.19,2023-10-27,Dormant ,751
+C00257,Aarav,Reddy,78,M,Hyderabad,Telangana,Self-employed,604165.37,2017-07-22,ACTIVE,356
+C00258,Aditya,Patel,22,M,Vijayawada,Andhra Pradesh,Self-employed,673568.91,31/13/2021,,371
+,Kavya,Sharma,37,male,Guntur,Andhra Pradesh,Business,274615.15,2014-06-11,Active,585
+C00260,Vihaan,Rao,43,Female,Chennai,Tamil Nadu,Freelancer,1378389.52,2018-04-17,active,799
+C00261,Vivaan,Gupta,26,M,Chennai,Tamil Nadu,Retired,1095017.55,2017-02-21,ACTIVE,788
+C00262,Ananya,Chowdhury,35,Female,New Delhi,Delhi,Retired,1805828.93,2021-07-23,,314
+C00263,Aarav,Patel,33,Other,New Delhi,Delhi,Business,1501427.95,2017-04-11,Dormant ,648
+C00264,Sai,Gupta,0,Other,Hyderabad,Telangana,Retired,368651.52,2020-05-19,active,789
+C00265,Riya,Mishra,50,M,Jaipur,Rajasthan,Student,804165.72,2025-06-14,Closed,735
+C00266,Neha,Verma,21,F,Chennai,Tamil Nadu,Business,233344.21,2023-02-19,Active,480
+C00267,Meera,Singh,22,F,Mumbai,Maharashtra,Student,783418.93,2016-06-15,Closed,638
+C00268,Saanvi,Joshi,71,M,New Delhi,Delhi,Freelancer,644679.95,2025-03-02,Closed,796
+C00269,Neha,Sharma,21,F,New Delhi,Delhi,Salaried,1892795.28,2022-15-40,Active,825
+C00270,Aarav,Naidu,76,,Kolkata,West Bengal,Retired,561997.38,2025-06-04,Dormant ,875
+C00271,Vivaan,Singh,73,F,Ahmedabad,Gujarat,Freelancer,1525046.08,2018-02-10,Closed,323
+C00272,Sai,Iyer,56,M,Guntur,Andhra Pradesh,Student,523579.76,2019-03-07,Active,1200
+C00273,Riya,Iyer,25,Female,Mumbai,Maharashtra,Freelancer,559345.86,2014-11-21,Dormant,700
+C00274,Neha,Joshi,82,M,Hyderabad,Telangana,Business,135873.71,2019-03-25,active,579
+C00275,Riya,Kumar,62,Female,Jaipur,Rajasthan,Retired,2378649.82,2022-06-10,active,626
+C00276,Neha,Chowdhury,21,M,Vijayawada,Andhra Pradesh,Salaried,741637.02,2018-04-27,Dormant,380
+C00277,Aanya,Kumar,64,Female,Guntur,Andhra Pradesh,Self-employed,255624.08,2020-05-04,Dormant,692
+C00278,Ira,Rao,71,Other,Guntur,Andhra Pradesh,Freelancer,2112536.16,2016-08-06,Dormant,659
+C00279,Ira,Naidu,60,Female,Ahmedabad,Gujarat,Salaried,1237608.53,2014-07-05,Dormant ,341
+C00280,Aditya,Rao,78,male,Chennai,Tamil Nadu,Retired,1462702.53,2020-11-25,active,717
+C00281,Ananya,Sharma,30,male,Pune,Maharashtra,Retired,2470973.78,2022-01-03,ACTIVE,304
+C00282,Anika,Naidu,150, FEMALE ,New Delhi,Delhi,Self-employed,1504816.89,2016-05-24,ACTIVE,670
+C00283,Aditya,Sharma,72,Male,Mumbai,Maharashtra,Business,375192.46,2017-06-25,Closed,689
+C00284,Ishaan,Naidu,18,,Mumbai,Maharashtra,Freelancer,1464573.15,2024-08-07,Closed,725
+C00285,Aanya,Das,66, FEMALE ,Hyderabad,Telangana,Salaried,1101402.71,2022-08-04,Closed,616
+C00286,Diya,Mishra,55,Male,Kolkata,West Bengal,Business,1365509.87,2025-06-02,ACTIVE,521
+C00287,Vihaan,Das,59,F,Chennai,Tamil Nadu,Business,1592030.67,2025-08-09,Dormant,543
+ ,Neha,Sharma,65,,New Delhi,Delhi,Self-employed,2463198.8,2020-04-14,active,426
+C00289,Aanya,Joshi,42,Male,Kolkata,West Bengal,Student,907750.24,2016-07-29,,685
+C00290,Ishaan,Mishra,55,,Jaipur,Rajasthan,Student,1312765.57,2021-04-13,,588
+C00291,Reyansh,Naidu,83,Female,Chennai,Tamil Nadu,Salaried,276106.57,2024-12-27,ACTIVE,643
+C00292,Anika,Patel,63,F,Ahmedabad,Gujarat,Student,936331.83,2021-01-14,Active,309
+C00293,Ishaan,Joshi,62,Other,Jaipur,Rajasthan,Freelancer,1364425.59,2014-11-28,Closed,453
+C00294,Kavya,Rao,77,F,Chennai,Tamil Nadu,Retired,2217626.75,2019-01-13,ACTIVE,389
+C00295,Aanya,Chowdhury,58,Female,Jaipur,Rajasthan,Freelancer,864654.99,2022-09-06,Closed,743
+C00296,Sai,Mishra,52,Other,Guntur,Andhra Pradesh,Business,769883.92,2024-08-23,Dormant,552
+C00297,Aarav,Naidu,57,Male,New Delhi,Delhi,Self-employed,422672.53,2020-06-11,ACTIVE,623
+C00298,Meera,Reddy,72,Female,Mumbai,Maharashtra,Business,2115691.39,2025-08-31,Active,629
+C00299,Arjun,Singh,55,F,Kochi,Kerala,Retired,1484347.6,2019-11-21,,300
+C00300,Vihaan,Das,45,,Bengaluru,Karnataka,Self-employed,2307033.52,2019-05-09,active,466
+C00301,Priya,Gupta,64,Male,Kochi,Kerala,Retired,1082189.11,2016-08-29,Active,896
+C00302,Riya,Patel,45,,Jaipur,Rajasthan,Salaried,1622797.71,2024-08-24,,623
+C00303,Arjun,Patel,26,male,Mumbai,Maharashtra,Salaried,486685.54,2024-07-17,Dormant,896
+C00304,Arjun,Reddy,77,,Kochi,Kerala,Self-employed,772244.43,2014-07-26,ACTIVE,483
+C00305,Vivaan,Naidu,78, FEMALE ,Ahmedabad,Gujarat,Self-employed,1958456.72,2020-08-17,Dormant ,390
+C00306,Aarav,Naidu,43,,Kochi,Kerala,Student,468786.85,2020-04-25,Dormant,517
+C00307,Vihaan,Nair,65, FEMALE ,Vijayawada,Andhra Pradesh,Student,1397783.62,2014-12-30,,360
+C00308,Vihaan,Nair,64,Other,Hyderabad,Telangana,Self-employed,322701.42,2024-04-01,Dormant,754
+C00309,Saanvi,Nair,23,M,Hyderabad,Telangana,Freelancer,1086813.34,2014-02-16,Dormant,802
+C00310,Aanya,Singh,25, FEMALE ,New Delhi,Delhi,Retired,2076261.6,2018-08-21,Dormant,819
+C00311,Anika,Joshi,64,Male,Kolkata,West Bengal,Business,1161022.77,2014-06-13,Dormant ,688
+C00312,Meera,Mishra,50,Female,New Delhi,Delhi,Salaried,217403.73,2025-09-08,Dormant,519
+C00313,Diya,Naidu,36,M,New Delhi,Delhi,Business,1146909.62,2019-08-12,,429
+C00314,Meera,Joshi,82,Male,Vijayawada,Andhra Pradesh,Freelancer,493506.11,2020-10-14,ACTIVE,618
+C00315,Priya,Rao,65,F,Mumbai,Maharashtra,Business,1203452.05,2024-01-10,ACTIVE,650
+C00316,Diya,Naidu,unknown,M,Bengaluru,Karnataka,Self-employed,2031832.28,2014-10-03,,661
+C00317,Aditya,Das,24,F,Vijayawada,Andhra Pradesh,Freelancer,819059.73,2019-10-04,Dormant,802
+C00318,Ira,Rao,65,male,Ahmedabad,Gujarat,Self-employed,2215696.23,2019-03-13,active,815
+C00319,Ishaan,Joshi,34,Female,Guntur,Andhra Pradesh,Student,1891385.78,2022-04-12,Dormant ,587
+C00320,Reyansh,Chowdhury,57,Male,Pune,Maharashtra,Retired,578103.43,2022-06-26,Dormant ,685
+C00321,Ananya,Rao,  ,M,Kochi,Kerala,Retired,170394.7,2014-12-09,Active,791
+C00322,Kavya,Das,32,Male,Mumbai,Maharashtra,Salaried,767419.84,2017-01-14,active,685
+C00323,Ishaan,Nair,31,Male,Ahmedabad,Gujarat,Business,1197630.21,2022-03-05,Dormant ,530
+C00324,Priya,Patel,18,Female,Pune,Maharashtra,Student,1865109.84,2022-07-06,,882
+C00325,Anika,Reddy,39,Other,Kolkata,West Bengal,Freelancer,1168118.19,2021-07-05,Active,767
+C00326,Sai,Naidu,82,,Jaipur,Rajasthan,Salaried,1969835.53,2025-03-29,ACTIVE,390
+C00327,Vivaan,Chowdhury,36,Male,Pune,Maharashtra,Business,2353706.18,2015-05-21,,355
+C00328,Ira,Reddy,26,Female,Pune,Maharashtra,Retired,1024804.07,2014-07-11,Closed,587
+C00329,Reyansh,Reddy,40,F,Vijayawada,Andhra Pradesh,Retired,1998477.61,2024-10-24,Dormant ,668
+C00330,Priya,Gupta,32,Other,Hyderabad,Telangana,Freelancer,2474746.62,2020-11-26,active,low
+C00331,Aadhya,Mishra,48, FEMALE ,Pune,Maharashtra,Retired,2364805.77,2014-04-25,Active,882
+C00332,Sai,Mishra,85,Female,Guntur,Andhra Pradesh,Student,1736959.9,2015-04-20,Closed,440
+C00333,Ananya,Verma,83,Male,Kolkata,West Bengal,Student,1355323.87,2022-07-08,ACTIVE,456
+C00334,Vivaan,Iyer,63,M,Ahmedabad,Gujarat,Salaried,483739.25,2021-12-07,,
+C00335,Reyansh,Rao,84,Other,Jaipur,Rajasthan,Salaried,1378892.65,2024-08-26,Active,704
+C00336,Vihaan,Chowdhury,34,Other,Guntur,Andhra Pradesh,Freelancer,191853.34,2015-03-16,Active,780
+C00337,Meera,Gupta,unknown,M,Jaipur,Rajasthan,Salaried,942821.86,2023-07-27,active,580
+,Ishaan,Iyer,81,Other,Kolkata,West Bengal,Freelancer,1377603.85,2015-04-19,ACTIVE,780
+C00339,Priya,Sharma,57,,Mumbai,Maharashtra,Self-employed,989082.67,2021-02-15,active,309
+C00340,Saanvi,Iyer,41,F,Bengaluru,Karnataka,Student,2334826.44,2019-01-31,Closed,323
+C00341,Vihaan,Gupta,83,Other,Ahmedabad,Gujarat,Student,1241987.94,2017-06-22,,395
+C00342,Sai,Nair,50,Female,Pune,Maharashtra,Freelancer,1763273.95,2017-07-23,Dormant ,792
+C00343,Ishaan,Mishra,65,male,Pune,Maharashtra,Student,382567.98,2019-05-16,active,332
+C00344,Ishaan,Naidu,82,Female,Kochi,Kerala,Freelancer,522656.01,2020-01-27,Active,722
+C00345,Ishaan,Iyer,72,Other,Guntur,Andhra Pradesh,Freelancer,2471280.55,2014-10-12,ACTIVE,862
+C00346,Aadhya,Joshi,18,Male,Vijayawada,Andhra Pradesh,Retired,1571545.9,2019-11-19,Active,375
+C00347,Priya,Verma,24,,Chennai,Tamil Nadu,Business,1205164.31,2022-15-40,active,866
+C00348,Neha,Patel,59,Male,Hyderabad,Telangana,Student,1506450.32,2020-05-02,Dormant,604
+C00349,Riya,Joshi,79,,Pune,Maharashtra,Freelancer,1147010.19,2020-08-22,ACTIVE,469
+C00350,Anika,Mishra,78,F,Pune,Maharashtra,Business,2156478.05,2020-09-16,Dormant,414
+C00351,Reyansh,Joshi,20,Male,Pune,Maharashtra,Salaried,1757226.84,2023-10-13,ACTIVE,545
+C00352,Anika,Kumar,42,,Jaipur,Rajasthan,Freelancer,1391483.72,2020-12-17,active,701
+C00353,Ananya,Das,84,M,Kolkata,West Bengal,Business,443195.34,2025-05-01,active,342
+C00354,Ira,Mishra,68,Female,Vijayawada,Andhra Pradesh,Freelancer,1069341.73,2024-07-16,ACTIVE,545
+C00355,Meera,Naidu,39,male,Ahmedabad,Gujarat,Business,1995958.63,2014-02-19,Dormant ,823
+C00356,Priya,Verma,47,Male,Kochi,Kerala,Salaried,2427348.42,2018-10-28,Dormant,836
+C00357,Riya,Mishra,19,male,Hyderabad,Telangana,Freelancer,1523577.94,2016-02-14,,311
+C00358,Sai,Chowdhury,84,M,Kochi,Kerala,Retired,1140462.29,unknown,Dormant ,506
+C00359,Neha,Iyer,82,Male,Hyderabad,Telangana,Business,2148509.99,2025-10-01,ACTIVE,675
+C00360,Ishaan,Patel,80,Female,Chennai,Tamil Nadu,Student,1623185.54,2015-04-28,,349
+C00361,Kavya,Gupta,43,Female,Pune,Maharashtra,Retired,745304.72,2015-02-10,Active,678
+C00362,Meera,Reddy,46, FEMALE ,New Delhi,Delhi,Self-employed,2146752.98,2016-03-24,active,411
+C00363,Neha,Patel,39, FEMALE ,Kolkata,West Bengal,Salaried,129791.87,2022-12-24,,524
+C00364,Aadhya,Rao,81, FEMALE ,Hyderabad,Telangana,Freelancer,271362.73,2020-01-24,Closed,552
+C00365,Riya,Patel,85, FEMALE ,Hyderabad,Telangana,Business,2421772.77,2020-04-04,Dormant,723
+C00366,Anika,Gupta,37,Female,Vijayawada,Andhra Pradesh,Business,612684.59,2018-07-03,ACTIVE,543
+C00367,Saanvi,Nair,46, FEMALE ,Kochi,Kerala,Business,1451593.21,2015-08-16,ACTIVE,861
+C00368,Arjun,Iyer,19,Other,Ahmedabad,Gujarat,Self-employed,2182864.11,2024-02-09,ACTIVE,781
+C00369,Kavya,Sharma,53,Other,Jaipur,Rajasthan,Retired,774459.05,2024-07-01,,868
+C00370,Ishaan,Singh,29,Male,Vijayawada,Andhra Pradesh,Student,1036431.68,2022-10-30,Active,871
+C00371,Priya,Verma,unknown,Female,Pune,Maharashtra,Student,556899.89,2019-11-19,Dormant ,427
+C00372,Ira,Kumar,78,Other,Kochi,Kerala,Salaried,1807710.55,2017-09-20,Closed,305
+C00373,Aadhya,Gupta,85, FEMALE ,New Delhi,Delhi,Student,2207864.18,2021-04-15,ACTIVE,728
+C00374,Meera,Kumar,44,F,Jaipur,Rajasthan,Business,754909.1,2025-03-22,ACTIVE,390
+C00375,Reyansh,Rao,83, FEMALE ,New Delhi,Delhi,Business,1284173.74,2025-06-24,active,679
+C00376,Diya,Rao,64,Male,Mumbai,Maharashtra,Self-employed,1782145.29,2021-03-20,Active,489
+C00377,Riya,Chowdhury,56,male,Kochi,Kerala,Retired,976075.01,2019-01-11,,330
+C00378,Neha,Mishra,50,male,Ahmedabad,Gujarat,Salaried,1350782.75,2024-07-02,Dormant,789
+C00379,Meera,Verma,72,Female,Bengaluru,Karnataka,Student,955455.26,2021-06-07,,842
+C00380,Neha,Chowdhury,47, FEMALE ,Hyderabad,Telangana,Freelancer,2059691.06,2017-08-30,Dormant,597
+C00381,Vihaan,Chowdhury,83,male,Pune,Maharashtra,Retired,732688.77,2024-01-10,active,373
+C00382,Ishaan,Verma,51,male,New Delhi,Delhi,Student,2235893.57,2024-09-07,,602
+C00383,Arjun,Joshi,80, FEMALE ,Chennai,Tamil Nadu,Business,976451.74,2025-10-09,,723
+C00384,Diya,Sharma,22, FEMALE ,Kolkata,West Bengal,Salaried,1191284.84,2016-10-31,,730
+C00385,Kavya,Sharma,69,male,Chennai,Tamil Nadu,Freelancer,534621.59,2022-10-26,Dormant ,324
+C00386,Kavya,Mishra,85,male,New Delhi,Delhi,Business,470923.33,2014-04-22,ACTIVE,458
+C00387,Diya,Chowdhury,32,,Bengaluru,Karnataka,Self-employed,994781.04,2025-01-02,Dormant ,685
+C00388,Ananya,Rao,20,Female,Ahmedabad,Gujarat,Business,2327297.52,2019-05-26,Dormant ,477
+C00389,Diya,Kumar,19,M,Guntur,Andhra Pradesh,Business,1665697.07,2019-01-06,active,767
+C00390,Saanvi,Joshi,70,male,Hyderabad,Telangana,Salaried,360807.45,2021-09-06,Dormant ,691
+C00391,Meera,Patel,66,Other,Kolkata,West Bengal,Salaried,2010208.62,2020-06-08,Dormant ,340
+C00392,Meera,Joshi,48,Male,Guntur,Andhra Pradesh,Self-employed,211962.95,2024-04-27,,744
+C00393,Neha,Gupta,81,male,Kochi,Kerala,Self-employed,1109574.62,2015-11-20,Dormant ,716
+C00394,Meera,Verma,40,,Kochi,Kerala,Freelancer,2143931.13,2017-08-19,Active,527
+C00395,Neha,Joshi,65,Other,Bengaluru,Karnataka,Self-employed,1009967.1,2016-07-01,active,415
+C00396,Vivaan,Kumar,40,M,Ahmedabad,Gujarat,Student,2390269.99,2017-03-27,ACTIVE,388
+C00397,Priya,Mishra,47,,New Delhi,Delhi,Self-employed,581606.27,2020-03-28,Dormant,758
+C00398,Diya,Rao,51, FEMALE ,Bengaluru,Karnataka,Self-employed,1781195.83,2018-03-24,Active,716
+C00399,Saanvi,Naidu,83,Other,Ahmedabad,Gujarat,Business,1813401.06,2021-09-30,Closed,401
+C00400,Saanvi,Reddy,43,M,Ahmedabad,Gujarat,Retired,1062170.86,2021-08-22,Closed,480
+C00401,Sai,Rao,83, FEMALE ,Ahmedabad,Gujarat,Business,1993102.4,2020-02-13,active,447
+C00402,Diya,Kumar,40,Male,Guntur,Andhra Pradesh,Freelancer,1636523.53,2019-10-03,Active,567
+C00403,Ira,Naidu,20,M,Mumbai,Maharashtra,Business,1398384.81,2022-01-14,,868
+C00404,Priya,Das,80,Other,Pune,Maharashtra,Retired,266492.14,2022-10-12,,492
+C00405,Aanya,Gupta,76,M,Guntur,Andhra Pradesh,Salaried,1028932.03,2019-06-23,Closed,498
+C00406,Neha,Joshi,82, FEMALE ,Chennai,Tamil Nadu,Business,1632167.04,2023-08-05,,820
+C00407,Sai,Iyer,63,Female,Pune,Maharashtra,Self-employed,463314.32,2016-11-07,Dormant,-50
+C00408,Aditya,Gupta,26,F,Guntur,Andhra Pradesh,Retired,920958.51,2025-08-29,Closed,758
+C00409,Ira,Singh,63,Male,Kolkata,West Bengal,Freelancer,531143.88,2024-12-05,Active,690
+C00410,Vivaan,Sharma,55,male,Vijayawada,Andhra Pradesh,Freelancer,1143236.47,2023-01-09,active,371
+C00411,Sai,Naidu,79, FEMALE ,Pune,Maharashtra,Retired,1960413.38,2019-05-18,Active,870
+C00412,Reyansh,Singh,23,Male,Guntur,Andhra Pradesh,Freelancer,2310475.03,2014-10-20,Dormant,630
+C00413,Kavya,Das,70,Female,New Delhi,Delhi,Self-employed,1813243.28,2022-07-08,Dormant,870
+C00414,Anika,Patel,38,Other,Pune,Maharashtra,Freelancer,2315460.69,2016-12-28,Dormant,442
+C00415,Riya,Verma,41,Female,New Delhi,Delhi,Student,N/A,,Closed,313
+C00416,Reyansh,Joshi,50,M,Kochi,Kerala,Freelancer,960236.17,2024-04-26,ACTIVE,528
+C00417,Kavya,Verma,50,Female,Chennai,Tamil Nadu,Student,571022.63,2017-08-13,,386
+C00418,Arjun,Reddy,61,Other,Chennai,Tamil Nadu,Retired,2290234.57,2022-11-04,Active,low
+C00419,Anika,Gupta,40,Other,Guntur,Andhra Pradesh,Freelancer,1943184.5,2015-09-19,Closed,389
+C00420,Meera,Chowdhury,57,F,Mumbai,Maharashtra,Salaried,2273595.39,2016-10-20,,506
+C00421,Riya,Chowdhury,37,Other,Kolkata,West Bengal,Retired,2423145.83,2015-07-05,Dormant,750
+C00422,Ira,Rao,77,Other,Vijayawada,Andhra Pradesh,Student,2460460.71,2019-05-12,,604
+C00423,Kavya,Naidu,29,,Guntur,Andhra Pradesh,Business,1800296.67,2018-06-14,ACTIVE,438
+C00424,Meera,Chowdhury,50,M,Jaipur,Rajasthan,Student,2239316.08,2023-03-31,active,758
+C00425,Aarav,Rao,49,Male,Bengaluru,Karnataka,Freelancer,2491664.62,2014-02-20,,648
+C00426,Arjun,Kumar,70,Other,New Delhi,Delhi,Self-employed,2143049.75,,Dormant,341
+C00427,Kavya,Naidu,38, FEMALE ,Hyderabad,Telangana,Self-employed,1938328.6,2024-11-04,Dormant ,398
+C00428,Arjun,Das,52,Female,Kolkata,West Bengal,Salaried,N/A,2025-07-31,,763
+C00429,Aditya,Gupta,59,,New Delhi,Delhi,Salaried,2083496.32,2024-07-19,Closed,693
+C00430,Aarav,Chowdhury,24,Female,Kochi,Kerala,Salaried,1864951.88,2024-08-13,ACTIVE,736
+C00431,Neha,Nair,79,F,Bengaluru,Karnataka,Retired,1817102.55,2023-05-24,Closed,415
+C00432,Ananya,Verma,63,M,Ahmedabad,Gujarat,Salaried,1349073.13,2024-06-06,,388
+C00433,Meera,Sharma,79,F,Chennai,Tamil Nadu,Business,2469015.99,2020-06-29,ACTIVE,880
+C00434,Anika,Reddy,81,Other,Jaipur,Rajasthan,Salaried,729483.15,2020-08-08,Closed,796
+C00435,Riya,Kumar,28,M,Pune,Maharashtra,Retired,2209553.13,2019-09-24,,499
+C00436,Neha,Singh,39,Female,Vijayawada,Andhra Pradesh,Business,1933278.57,2022-03-30,Dormant,706
+C00437,Aadhya,Singh,20, FEMALE ,Guntur,Andhra Pradesh,Retired,599830.85,2018-08-07,Dormant ,619
+C00438,Aadhya,Rao,63, FEMALE ,Bengaluru,Karnataka,Salaried,2372358.84,2020-09-23,,802
+C00439,Arjun,Reddy,40,Male,Kochi,Kerala,Student,1176297.11,2023-08-13,active,717
+C00440,Kavya,Kumar,61,Male,Ahmedabad,Gujarat,Student,1450019.08,2015-04-30,ACTIVE,854
+ ,Reyansh,Patel,44,,Mumbai,Maharashtra,Student,589396.69,2021-08-08,active,539
+C00442,Anika,Das,62,M,Kolkata,West Bengal,Salaried,785205.4,2022-09-17,active,789
+C00443,Reyansh,Reddy,77,M,Pune,Maharashtra,Self-employed,464260.77,2020-03-02,ACTIVE,409
+C00444,Anika,Singh,79,male,Mumbai,Maharashtra,Salaried,2054338.78,2019-05-07,ACTIVE,436
+C00445,Aarav,Verma,41,Other,Bengaluru,Karnataka,Business,1452053.09,2021-11-25,Dormant ,804
+C00446,Vivaan,Kumar,60,Male,Mumbai,Maharashtra,Salaried,2428709.06,2024-09-19,,445
+C00447,Kavya,Iyer,61,,Mumbai,Maharashtra,Retired,779159.98,2017-07-02,Dormant ,798
+C00448,Aadhya,Reddy,70,Female,Bengaluru,Karnataka,Salaried,1982205.71,2024-09-02,ACTIVE,501
+C00449,Anika,Chowdhury,51,Other,Kolkata,West Bengal,Salaried,903033.94,2025-08-25,Dormant,774
+C00450,Vihaan,Reddy,49,Female,Mumbai,Maharashtra,Student,2066902.11,2017-08-06,Closed,346
+C00451,Meera,Kumar,24,F,New Delhi,Delhi,Salaried,1307318.49,2025-01-06,Closed,684
+C00452,Ananya,Nair,46,male,Kolkata,West Bengal,Salaried,128258.44,2014-08-07,Dormant,682
+C00453,Sai,Reddy,39,,Hyderabad,Telangana,Salaried,524620.74,2022-12-27,Closed,577
+C00454,Neha,Sharma,52,Female,Mumbai,Maharashtra,Student,2005350.25,31/13/2021,active,730
+C00455,Kavya,Rao,21,,New Delhi,Delhi,Business,2124390.09,2024-02-19,,439
+C00456,Anika,Chowdhury,59, FEMALE ,Vijayawada,Andhra Pradesh,Self-employed,883404.4,2022-08-24,Closed,412
+C00457,Aanya,Das,82,Female,Vijayawada,Andhra Pradesh,Salaried,1294283.11,2017-07-11,Active,897
+C00458,Aanya,Iyer,72,Male,Hyderabad,Telangana,Salaried,1565063.15,2015-11-21,,674
+C00459,Aditya,Singh,25,M,Vijayawada,Andhra Pradesh,Self-employed,2262181.22,2021-02-10,,421
+C00460,Diya,Joshi,84,Other,Kochi,Kerala,Business,1096967.45,2019-09-16,ACTIVE,577
+C00461,Kavya,Kumar,48,Female,Chennai,Tamil Nadu,Freelancer,1965336.29,2022-07-29,Dormant ,540
+C00462,Sai,Mishra,28,Other,Bengaluru,Karnataka,Retired,1650828.75,2024-04-07,Dormant ,885
+C00463,Meera,Mishra,20,M,Guntur,Andhra Pradesh,Business,-25000,2025-03-13,Dormant,782
+C00464,Ira,Rao,19,M,Mumbai,Maharashtra,Business,1766953.43,2024-12-16,Closed,658
+C00465,Aarav,Rao,28,F,Bengaluru,Karnataka,Freelancer,2284805.42,2017-08-15,ACTIVE,735
+C00466,Diya,Naidu,35,M,Ahmedabad,Gujarat,Freelancer,600480.78,2025-01-13,Active,328
+C00467,Aadhya,Reddy,49,Female,Chennai,Tamil Nadu,Business,1160608.22,2020-08-21,Dormant,320
+C00468,Anika,Chowdhury,53,Female,Guntur,Andhra Pradesh,Freelancer,2495384.06,2025-02-01,Closed,741
+C00469,Ananya,Naidu,26,male,Hyderabad,Telangana,Business,1104572.49,2015-12-03,Active,343
+C00470,Saanvi,Das,51,Other,Jaipur,Rajasthan,Retired,876030.16,2017-01-03,Closed,low
+C00471,Neha,Sharma,56,F,Mumbai,Maharashtra,Retired,875852.18,2017-05-05,active,724
+C00472,Arjun,Mishra,20,F,Kolkata,West Bengal,Freelancer,1221819.23,2016-04-13,,844
+C00473,Riya,Nair,82,Female,Hyderabad,Telangana,Business,2365543.71,2022-12-05,ACTIVE,411
+C00474,Sai,Patel,76,F,Bengaluru,Karnataka,Business,2372021.48,2015-01-02,,732
+C00475,Sai,Naidu,34,F,Bengaluru,Karnataka,Self-employed,1452297.9,2020-10-10,ACTIVE,887
+C00476,Ishaan,Rao,64,male,Kolkata,West Bengal,Retired,869041.47,2015-06-12,,539
+C00477,Vivaan,Iyer,81,Female,Guntur,Andhra Pradesh,Freelancer,1696595.58,2018-02-19,ACTIVE,882
+C00478,Neha,Iyer,38,F,Guntur,Andhra Pradesh,Salaried,154865.31,2016-05-30,Closed,895
+C00479,Priya,Sharma,68,F,Kochi,Kerala,Business,1316356.72,2022-01-12,Active,891
+C00480,Priya,Kumar,82,F,Guntur,Andhra Pradesh,Freelancer,1515557.81,2020-12-16,,741
+C00481,Aanya,Chowdhury,25,Male,New Delhi,Delhi,Retired,1058361.76,2023-07-26,Active,396
+C00482,Aanya,Joshi,26,male,Hyderabad,Telangana,Freelancer,382428.28,2024-02-11,Closed,673
+C00483,Reyansh,Rao,19,Female,Bengaluru,Karnataka,Freelancer,398253.0,2017-02-23,Dormant,865
+C00484,Saanvi,Patel,55,Female,New Delhi,Delhi,Salaried,1212932.6,2016-08-08,Dormant,641
+C00485,Vivaan,Iyer,49, FEMALE ,New Delhi,Delhi,Student,945346.15,2021-06-25,ACTIVE,555
+C00486,Ishaan,Sharma,39,Male,Hyderabad,Telangana,Self-employed,590694.03,,Dormant ,836
+C00487,Aanya,Reddy,84,,Guntur,Andhra Pradesh,Retired,555559.66,,Closed,826
+C00488,Ananya,Reddy,75,Male,Guntur,Andhra Pradesh,Self-employed,506573.76,2014-01-04,Closed,829
+C00489,Diya,Reddy,64,F,Pune,Maharashtra,Salaried,125388.78,2016-05-22,Dormant,806
+C00490,Aadhya,Verma,42,,Jaipur,Rajasthan,Retired,692360.08,2025-08-12,ACTIVE,507
+C00491,Diya,Chowdhury,84, FEMALE ,Kolkata,West Bengal,Student,661673.94,2016-08-22,Dormant ,796
+C00492,Sai,Rao,29,F,Bengaluru,Karnataka,Freelancer,2243594.7,2020-09-11,,631
+C00493,Meera,Kumar,31,Female,Mumbai,Maharashtra,Self-employed,1017429.01,2020-06-10,Dormant ,333
+C00494,Riya,Naidu,64,male,Pune,Maharashtra,Student,2324440.35,2018-02-18,Dormant,312
+C00495,Aadhya,Sharma,150,Male,Kolkata,West Bengal,Self-employed,933919.35,31/13/2021,Dormant,536
+C00496,Anika,Rao,85,Other,Chennai,Tamil Nadu,Business,801325.73,2025-05-01,,770
+C00497,Anika,Patel,60,Female,Kolkata,West Bengal,Retired,1532158.61,2020-07-07,ACTIVE,624
+C00498,Vivaan,Gupta,82,F,Vijayawada,Andhra Pradesh,Retired,1269403.77,2022-07-07,Dormant ,492
+C00499,Meera,Patel,28,Female,Vijayawada,Andhra Pradesh,Student,324667.47,2015-08-11,Dormant ,861
+C00500,Saanvi,Nair,51,F,Hyderabad,Telangana,Freelancer,891123.76,2019-04-21,,743
+C00501,Kavya,Das,68,male,Guntur,Andhra Pradesh,Business,2101251.01,2016-09-15,ACTIVE,659
+c00502,Aditya,Singh,56,F,Mumbai,Maharashtra,Retired,179653.92,2020-04-03,active,627
+C00503,Aditya,Das,18,,Pune,Maharashtra,Business,1761981.66,2016-08-01,,621
+C00504,Aanya,Das,60,,Mumbai,Maharashtra,Retired,765584.63,2017-02-16,Dormant ,411
+C00505,Sai,Mishra,24,F,Pune,Maharashtra,Salaried,666135.56,2022-09-19,Active,644
+C00506,Diya,Singh,58,male,Mumbai,Maharashtra,Business,1121531.61,2024-02-11,Closed,318
+C00507,Aanya,Singh,32,Female,Bengaluru,Karnataka,Freelancer,2044618.56,2023-09-05,active,435
+C00508,Ira,Mishra,70,Male,Kochi,Kerala,Business,2042863.42,2021-07-30,,403
+C00509,Aanya,Verma,69,,Chennai,Tamil Nadu,Student,1228276.03,2021-09-12,Active,565
+C00510,Arjun,Verma,36,Male,Kochi,Kerala,Student,320971.6,2025-07-22,active,534
+C00511,Neha,Sharma,150,male,Guntur,Andhra Pradesh,Salaried,1073917.63,2021-01-26,Active,567
+C00512,Ananya,Iyer,52,M,Bengaluru,Karnataka,Self-employed,578643.21,2025-01-21,,582
+C00513,Reyansh,Kumar,83, FEMALE ,Mumbai,Maharashtra,Student,2498352.25,2025-04-22,ACTIVE,446
+C00514,Priya,Nair,51,,Kochi,Kerala,Self-employed,422186.8,2017-08-02,Dormant ,869
+C00515,Riya,Singh,65,Male,Chennai,Tamil Nadu,Self-employed,1726831.57,2015-04-14,,527
+C00516,Sai,Das,51,Female,Mumbai,Maharashtra,Self-employed,149370.79,2022-02-14,Dormant ,859
+C00517,Meera,Gupta,63,F,Hyderabad,Telangana,Salaried,1311176.92,2019-10-27,Dormant ,821
+C00518,Aarav,Mishra,58,,New Delhi,Delhi,Student,2104731.56,2025-08-27,Dormant ,506
+C00519,Arjun,Mishra,74,M,Vijayawada,Andhra Pradesh,Self-employed,2216130.07,2016-09-26,,739
+C00520,Riya,Das,69,Other,Bengaluru,Karnataka,Retired,425408.51,2023-11-25,ACTIVE,467
+C00521,Priya,Singh,47, FEMALE ,Chennai,Tamil Nadu,Student,569756.93,2019-08-05,Dormant ,771
+C00522,Vivaan,Iyer,50,Female,Vijayawada,Andhra Pradesh,Freelancer,971412.65,2020-06-07,Active,643
+C00523,Aarav,Reddy,32,F,Hyderabad,Telangana,Freelancer,460331.52,2014-01-06,ACTIVE,736
+C00524,Vivaan,Naidu,81,F,Pune,Maharashtra,Business,605311.15,2017-12-03,,383
+C00525,Anika,Chowdhury,19,male,Vijayawada,Andhra Pradesh,Retired,857243.13,2016-03-03,Dormant ,728
+C00526,Aadhya,Singh,67,,Kolkata,West Bengal,Business,1019661.48,unknown,Active,821
+C00527,Sai,Sharma,32,male,Kochi,Kerala,Retired,2242044.84,2016-09-16,Dormant ,565
+C00528,Neha,Reddy,63, FEMALE ,Chennai,Tamil Nadu,Freelancer,477808.64,2021-02-18,ACTIVE,736
+C00529,Saanvi,Verma,85,male,Mumbai,Maharashtra,Business,1765847.95,2014-02-20,Closed,431
+C00530,Vihaan,Patel,65,M,Hyderabad,Telangana,Student,1353749.11,2018-12-27,Active,707
+C00531,Sai,Joshi,64, FEMALE ,Chennai,Tamil Nadu,Retired,278094.3,2024-09-11,Dormant,517
+C00532,Aanya,Das,37,Female,Guntur,Andhra Pradesh,Retired,122193.02,2016-08-20,active,876
+C00533,Priya,Joshi,22,F,Guntur,Andhra Pradesh,Retired,2062811.97,2022-07-10,Closed,378
+C00534,Diya,Reddy,25,Male,New Delhi,Delhi,Salaried,419507.74,2015-12-21,,306
+C00535,Ananya,Sharma,60,M,Chennai,Tamil Nadu,Salaried,2384684.27,unknown,,685
+C00536,Ananya,Mishra,32,male,Chennai,Tamil Nadu,Retired,"1,2,3,000",2017-07-24,Dormant ,723
+C00537,Ishaan,Gupta,34,,Hyderabad,Telangana,Self-employed,2337734.91,2022-06-14,ACTIVE,563
+C00538,Ananya,Mishra,  ,M,Pune,Maharashtra,Retired,766856.62,2024-05-30,,335
+C00539,Kavya,Singh,67,male,Vijayawada,Andhra Pradesh,Student,351120.26,2024-11-08,Closed,892
+C00540,Neha,Rao,37,F,Chennai,Tamil Nadu,Business,1789235.63,2021-04-29,Active,717
+C00541,Aditya,Mishra,57,F,Guntur,Andhra Pradesh,Salaried,1264338.76,2017-09-28,,624
+C00542,Meera,Rao,69,M,Hyderabad,Telangana,Business,2288496.64,2015-03-15,Dormant ,364
+C00543,Vivaan,Patel,83, FEMALE ,Pune,Maharashtra,Retired,1059208.48,2021-09-01,Dormant,396
+C00544,Reyansh,Sharma,23,Other,Pune,Maharashtra,Student,2331091.55,2021-02-09,ACTIVE,807
+C00545,Anika,Gupta,71,male,Kolkata,West Bengal,Business,952637.6,2025-07-17,ACTIVE,720
+C00546,Ira,Chowdhury,84,F,Kochi,Kerala,Salaried,834469.2,2025-10-08,Dormant,763
+C00547,Aanya,Verma,63,Other,Kochi,Kerala,Salaried,247364.28,2016-09-04,ACTIVE,694
+C00548,Riya,Mishra,45, FEMALE ,Ahmedabad,Gujarat,Retired,832189.79,2024-02-24,Active,659
+C00549,Kavya,Das,78,Female,Pune,Maharashtra,Retired,195987.44,2014-04-14,active,618
+C00550,Priya,Patel,39,M,New Delhi,Delhi,Freelancer,2226770.15,2021-01-16,,475
+C00551,Diya,Singh,42,F,Jaipur,Rajasthan,Retired,2295869.72,2016-01-08,ACTIVE,634
+C00552,Kavya,Gupta,37,Other,Kochi,Kerala,Freelancer,274499.67,2023-09-15,Active,830
+C00553,Ananya,Naidu,38,Male,Pune,Maharashtra,Retired,2442418.48,2019-06-16,ACTIVE,893
+C00554,Aditya,Rao,65,Male,Mumbai,Maharashtra,Salaried,369624.32,2017-01-01,Dormant,426
+C00555,Priya,Singh,81,Male,Pune,Maharashtra,Student,1951347.94,2021-11-29,active,791
+C00556,Neha,Gupta,83,F,Mumbai,Maharashtra,Retired,1647585.81,2016-08-23,Active,652
+C00557,Riya,Chowdhury,33, FEMALE ,Mumbai,Maharashtra,Retired,1431319.68,2023-08-18,Active,539
+C00558,Ananya,Patel,63, FEMALE ,Vijayawada,Andhra Pradesh,Retired,998197.08,31/13/2021,Dormant,753
+C00559,Sai,Rao,84,male,Vijayawada,Andhra Pradesh,Retired,1866705.36,2015-09-29,Closed,470
+C00560,Arjun,Sharma,67,Male,New Delhi,Delhi,Salaried,1273202.77,2021-06-27,active,470
+C00561,Aanya,Das,27,Female,Kolkata,West Bengal,Self-employed,1227567.43,2025-06-14,Active,804
+C00562,Aadhya,Nair,37,Other,Mumbai,Maharashtra,Business,1871373.8,2017-10-30,Active,316
+C00563,Arjun,Gupta,77, FEMALE ,Kolkata,West Bengal,Freelancer,898996.52,,,763
+C00564,Aanya,Nair,53,Female,Chennai,Tamil Nadu,Business,1991624.45,2023-06-05,Dormant ,704
+C00565,Diya,Rao,72,Other,Mumbai,Maharashtra,Business,1711749.45,2024-05-30,Active,617
+C00566,Neha,Singh,54, FEMALE ,Mumbai,Maharashtra,Student,1098464.43,2015-09-01,Dormant ,711
+C00567,Priya,Patel,77,,Mumbai,Maharashtra,Retired,2390733.78,2020-07-12,,302
+C00568,Ira,Patel,24, FEMALE ,Guntur,Andhra Pradesh,Retired,1165795.13,2014-07-19,Active,344
+C00569,Kavya,Sharma,60,Female,Guntur,Andhra Pradesh,Freelancer,1718892.18,2020-08-25,ACTIVE,627
+C00570,Kavya,Rao,73,M,Pune,Maharashtra,Salaried,2419598.09,2025-02-24,,614
+C00571,Neha,Patel,71,F,Mumbai,Maharashtra,Self-employed,1348512.64,2017-07-18,Closed,469
+C00572,Aadhya,Naidu,22,Other,Bengaluru,Karnataka,Student,1610598.17,2014-09-01,ACTIVE,450
+C00573,Aadhya,Nair,77,male,Hyderabad,Telangana,Student,1173972.12,2020-07-03,,412
+C00574,Aanya,Mishra,58,M,Chennai,Tamil Nadu,Business,903598.43,2015-06-24,,456
+C00575,Vihaan,Singh,46,M,Bengaluru,Karnataka,Business,1063467.41,2020-08-21,Active,376
+C00576,Aadhya,Singh,26,Male,Chennai,Tamil Nadu,Retired,1601429.94,2020-08-21,ACTIVE,691
+C00577,Reyansh,Naidu,53,male,Guntur,Andhra Pradesh,Business,138873.36,2022-09-27,active,368
+C00578,Kavya,Nair,44,F,Pune,Maharashtra,Retired,1177468.79,2022-09-12,Dormant ,832
+C00579,Ishaan,Iyer,18,Other,Kochi,Kerala,Retired,N/A,2025-06-04,active,445
+C00580,Meera,Das,76, FEMALE ,Kochi,Kerala,Business,830508.1,unknown,,806
+C00581,Reyansh,Verma,68, FEMALE ,Vijayawada,Andhra Pradesh,Student,540501.97,2024-08-28,Dormant,387
+C00582,Ananya,Mishra,57,M,Guntur,Andhra Pradesh,Freelancer,408187.32,2019-06-21,Dormant,882
+C00583,Neha,Patel,42,F,Kolkata,West Bengal,Student,1587221.89,2021-07-01,ACTIVE,787
+C00584,Aditya,Patel,82,,Ahmedabad,Gujarat,Business,2079392.03,2014-09-12,,506
+C00585,Reyansh,Reddy,62, FEMALE ,New Delhi,Delhi,Retired,1696268.24,2022-07-01,ACTIVE,393
+C00586,Neha,Patel,47,F,Hyderabad,Telangana,Business,893073.4,2018-06-29,ACTIVE,718
+C00587,Aanya,Mishra,66,Female,Pune,Maharashtra,Self-employed,1706501.57,unknown,active,841
+C00588,Kavya,Mishra,42,Other,Kochi,Kerala,Freelancer,1213009.63,2022-03-17,Closed,414
+C00589,Ishaan,Reddy,71,male,Kolkata,West Bengal,Salaried,1520542.01,2022-09-25,Dormant ,300
+C00590,Riya,Singh,33,M,New Delhi,Delhi,Student,872565.28,2022-07-09,,847
+C00591,Ananya,Reddy,19,M,Chennai,Tamil Nadu,Business,1171395.5,2014-05-20,,378
+C00592,Vivaan,Joshi,39,Other,New Delhi,Delhi,Freelancer,1548040.09,2014-05-22,Closed,574
+C00593,Diya,Das,55,Male,Guntur,Andhra Pradesh,Freelancer,2223301.11,2015-08-07,active,436
+C00594,Sai,Reddy,50,Male,Kolkata,West Bengal,Student,687096.99,2015-12-11,,487
+C00595,Anika,Joshi,66,Female,Ahmedabad,Gujarat,Freelancer,2306385.35,2021-12-22,Active,550
+C00596,Kavya,Rao,44,Other,Ahmedabad,Gujarat,Retired,467262.22,2019-03-18,Dormant ,687
+C00597,Meera,Joshi,62, FEMALE ,Pune,Maharashtra,Self-employed,1893523.83,2024-07-04,Dormant,578
+C00598,Vivaan,Gupta,34,F,Kochi,Kerala,Student,408572.06,2025-03-11,active,742
+C00599,Priya,Singh,48,F,Guntur,Andhra Pradesh,Freelancer,1880626.35,2017-08-31,Dormant ,807
+C00600,Ira,Chowdhury,52,Female,Vijayawada,Andhra Pradesh,Self-employed,N/A,2020-04-09,active,301
+C00601,Aadhya,Joshi,24, FEMALE ,Mumbai,Maharashtra,Self-employed,850187.48,2025-01-02,Closed,842
+C00602,Priya,Sharma,47,Other,Pune,Maharashtra,Salaried,1262082.14,2023-05-13,,419
+C00603,Saanvi,Nair,56,male,Guntur,Andhra Pradesh,Business,2008831.18,2016-02-23,Dormant ,447
+C00604,Arjun,Mishra,64,Male,Chennai,Tamil Nadu,Retired,2454259.39,2023-06-26,active,540
+C00605,Aanya,Gupta,63, FEMALE ,New Delhi,Delhi,Freelancer,356059.3,2016-09-13,active,669
+C00606,Saanvi,Gupta,61,Male,Guntur,Andhra Pradesh,Freelancer,1307920.52,2023-10-04,ACTIVE,863
+C00607,Kavya,Rao,82,Other,Guntur,Andhra Pradesh,Retired,1275362.47,2017-02-16,Closed,362
+ ,Aarav,Das,53,Other,Kochi,Kerala,Freelancer,2017171.48,2020-11-30,ACTIVE,872
+C00609,Riya,Mishra,63,M,Jaipur,Rajasthan,Student,2150585.31,2016-10-27,Active,608
+C00610,Vihaan,Rao,61,F,Hyderabad,Telangana,Self-employed,2008196.08,2016-11-14,Closed,720
+C00611,Arjun,Mishra,41,,Kochi,Kerala,Retired,2493128.09,2025-05-19,Closed,520
+C00612,Arjun,Joshi,85,F,Kolkata,West Bengal,Retired,1970636.14,2019-08-07,Dormant ,492
+C00613,Ira,Verma,24,M,Kolkata,West Bengal,Self-employed,2151667.6,2019-08-04,active,468
+C00614,Ira,Reddy,76,Male,Hyderabad,Telangana,Business,2318824.84,2015-08-21,,811
+C00615,Aarav,Gupta,52,Female,Guntur,Andhra Pradesh,Student,1572517.03,2015-12-09,active,732
+C00616,Sai,Sharma,83,Female,Vijayawada,Andhra Pradesh,Retired,1881924.98,2017-03-15,Closed,523
+C00617,Sai,Sharma,39,,Chennai,Tamil Nadu,Student,"₹ 5,00,000",2024-06-18,active,520
+C00618,Vivaan,Mishra,33,Female,Guntur,Andhra Pradesh,Student,1062844.84,2025-09-07,ACTIVE,660
+C00619,Sai,Rao,82,Female,Vijayawada,Andhra Pradesh,Business,976898.02,2019-07-25,ACTIVE,824
+C00620,Sai,Reddy,75,Male,Jaipur,Rajasthan,Freelancer,1756980.19,2020-03-03,Dormant ,472
+C00621,Vivaan,Kumar,21,Female,Guntur,Andhra Pradesh,Self-employed,2452350.73,2017-05-23,Active,682
+C00622,Riya,Patel,83,M,Mumbai,Maharashtra,Freelancer,694163.05,31/13/2021,Dormant ,707
+C00623,Aditya,Rao,65,M,Ahmedabad,Gujarat,Retired,931981.5,2014-04-21,Closed,730
+C00624,Kavya,Reddy,63,Other,Pune,Maharashtra,Business,155264.19,2024-07-07,Closed,384
+C00625,Vihaan,Gupta,53,,Mumbai,Maharashtra,Student,452225.49,2018-07-25,active,606
+C00626,Ishaan,Patel,50,Female,Hyderabad,Telangana,Business,1845905.36,2015-05-09,Dormant,569
+C00627,Diya,Singh,65,M,Chennai,Tamil Nadu,Business,646746.81,2018-05-02,Dormant ,795
+C00628,Aarav,Verma,35,F,Ahmedabad,Gujarat,Retired,855686.11,2016-04-27,active,511
+C00629,Anika,Joshi,46,Female,Mumbai,Maharashtra,Freelancer,1101490.9,2018-09-03,Dormant ,395
+C00630,Ira,Naidu,  ,F,New Delhi,Delhi,Salaried,802668.94,2021-01-17,Closed,638
+C00631,Saanvi,Singh,59,F,New Delhi,Delhi,Business,1119005.16,2018-07-07,ACTIVE,533
+C00632,Reyansh,Kumar,60,male,New Delhi,Delhi,Salaried,1458137.35,2025-06-24,Dormant ,665
+C00633,Aarav,Reddy,33,,Hyderabad,Telangana,Business,2246985.44,2019-11-02,ACTIVE,472
+C00634,Aarav,Chowdhury,64, FEMALE ,Jaipur,Rajasthan,Retired,1865114.45,2017-06-26,Closed,851
+C00635,Anika,Iyer,60,,Chennai,Tamil Nadu,Retired,1335204.56,2018-01-05,Closed,764
+C00636,Meera,Mishra,41,,Bengaluru,Karnataka,Freelancer,1015692.72,2017-05-14,Dormant ,775
+C00637,Arjun,Mishra,59,Female,Jaipur,Rajasthan,Freelancer,1193449.65,2021-06-15,Active,635
+C00638,Vihaan,Rao,48,,Kolkata,West Bengal,Freelancer,1488419.78,2016-01-07,,792
+C00639,Neha,Nair,48,,Chennai,Tamil Nadu,Business,2395667.57,2017-04-13,Dormant,465
+C00640,Neha,Patel,25,,Kochi,Kerala,Self-employed,2418249.37,2024-06-28,Active,600
+C00641,Anika,Rao,41,Other,Pune,Maharashtra,Retired,544133.02,2025-07-12,Dormant ,892
+C00642,Aadhya,Gupta,55,Female,Kolkata,West Bengal,Self-employed,2077647.33,2021-02-03,Dormant,880
+C00643,Aditya,Das,40,Other,Guntur,Andhra Pradesh,Freelancer,993899.86,2019-08-26,,848
+C00644,Aditya,Sharma,70,male,Hyderabad,Telangana,Salaried,337005.66,2018-03-19,Dormant,721
+C00645,Kavya,Singh,37,Female,Ahmedabad,Gujarat,Student,511264.5,2017-05-04,ACTIVE,499
+C00646,Kavya,Joshi,74,F,Mumbai,Maharashtra,Self-employed,1969610.44,2017-01-23,Dormant,low
+C00647,Aditya,Nair,50,M,Hyderabad,Telangana,Freelancer,702512.0,2017-02-20,ACTIVE,556
+C00648,Anika,Iyer,22,male,Chennai,Tamil Nadu,Salaried,475239.58,,ACTIVE,781
+C00649,Ira,Gupta,47,Other,Bengaluru,Karnataka,Retired,1961591.5,2014-07-31,Dormant,484
+C00650,Priya,Iyer,84,Other,Bengaluru,Karnataka,Retired,1402540.91,2024-05-31,Dormant,466
+C00651,Aarav,Rao,50, FEMALE ,Mumbai,Maharashtra,Retired,1572066.88,2015-09-27,ACTIVE,311
+C00652,Vihaan,Singh,23,Male,Jaipur,Rajasthan,Business,1840891.65,2022-01-17,Dormant ,710
+C00653,Vihaan,Joshi,36,Male,Chennai,Tamil Nadu,Salaried,1207518.46,2021-05-21,Closed,525
+C00654,Neha,Chowdhury,68, FEMALE ,Bengaluru,Karnataka,Freelancer,997324.02,2024-02-04,Dormant,533
+C00655,Ishaan,Joshi,56,,Pune,Maharashtra,Freelancer,2373627.61,2018-04-28,Dormant,697
+C00656,Ananya,Mishra,61,Male,Guntur,Andhra Pradesh,Retired,1050733.32,2025-08-20,active,314
+C00657,Saanvi,Chowdhury,41,,Vijayawada,Andhra Pradesh,Student,919434.16,2019-10-06,Dormant ,451
+C00658,Neha,Singh,78,Male,New Delhi,Delhi,Student,1625776.59,2021-01-09,ACTIVE,570
+C00659,Vihaan,Das,23, FEMALE ,Chennai,Tamil Nadu,Student,750239.89,2015-10-03,,847
+C00660,Diya,Iyer,42, FEMALE ,Jaipur,Rajasthan,Retired,398090.28,2023-10-23,,774
+C00661,Aarav,Nair,41,M,Mumbai,Maharashtra,Business,702494.32,2018-04-24,Dormant ,514
+C00662,Arjun,Rao,26,M,Jaipur,Rajasthan,Freelancer,2091623.43,2018-02-17,Dormant ,895
+C00663,Kavya,Nair,38,F,Kolkata,West Bengal,Retired,1690498.54,2023-02-27,Closed,853
+C00664,Meera,Naidu,26,Female,Mumbai,Maharashtra,Business,187474.95,2022-09-15,Active,799
+C00665,Neha,Das,51,Other,Mumbai,Maharashtra,Freelancer,1853312.44,unknown,Dormant,880
+C00666,Kavya,Gupta,22,Female,Mumbai,Maharashtra,Retired,1141094.17,2016-07-02,,432
+C00667,Reyansh,Das,55,,New Delhi,Delhi,Student,1571756.62,2014-02-18,Closed,677
+C00668,Ishaan,Sharma,67,M,Ahmedabad,Gujarat,Business,2399344.43,2014-11-26,,491
+C00669,Ira,Verma,64,Male,Bengaluru,Karnataka,Business,1839803.25,2021-02-02,Dormant ,737
+C00670,Aanya,Singh,52,Other,Chennai,Tamil Nadu,Salaried,1671958.42,2020-07-14,Dormant ,356
+C00671,Ananya,Singh,71,F,Vijayawada,Andhra Pradesh,Business,890279.46,2017-01-27,Closed,415
+C00672,Saanvi,Patel,50,Other,Bengaluru,Karnataka,Freelancer,152045.64,2025-07-04,Dormant ,774
+C00673,Diya,Naidu,84, FEMALE ,Kolkata,West Bengal,Salaried,1429477.82,2024-10-02,Closed,362
+C00674,Ishaan,Iyer,24, FEMALE ,Ahmedabad,Gujarat,Self-employed,629554.89,2025-08-24,Active,451
+C00675,Priya,Iyer,61,,New Delhi,Delhi,Freelancer,967701.89,2023-02-01,active,460
+C00676,Saanvi,Singh,46,male,Ahmedabad,Gujarat,Business,1117349.43,2014-12-14,Active,358
+C00677,Ira,Patel,36,Other,Pune,Maharashtra,Freelancer,629435.24,2016-07-26,Closed,890
+C00678,Meera,Patel,62,Female,Bengaluru,Karnataka,Self-employed,1370683.61,2020-03-26,Closed,372
+C00679,Arjun,Iyer,43,Female,Chennai,Tamil Nadu,Salaried,1655917.97,2017-09-28,Closed,671
+C00680,Aditya,Chowdhury,56,male,Guntur,Andhra Pradesh,Business,1167808.71,2015-05-13,ACTIVE,331
+C00681,Diya,Verma,62,Other,Kochi,Kerala,Salaried,731852.93,2022-04-09,Active,899
+C00682,Diya,Das,73,Other,Kochi,Kerala,Salaried,768643.2,2025-01-05,Dormant,643
+C00683,Kavya,Singh,68,Other,Guntur,Andhra Pradesh,Student,214465.19,2014-12-16,Active,408
+C00684,Vivaan,Gupta,28,Male,Vijayawada,Andhra Pradesh,Self-employed,1475166.53,2024-04-24,active,685
+C00685,Diya,Patel,35,,Guntur,Andhra Pradesh,Salaried,2006553.64,2016-07-23,active,778
+C00686,Aarav,Singh,47,Male,Guntur,Andhra Pradesh,Business,1584025.27,2016-03-15,,789
+C00687,Arjun,Iyer,77,M,Bengaluru,Karnataka,Salaried,310953.24,2018-09-26,Active,727
+C00688,Reyansh,Reddy,29,F,Pune,Maharashtra,Business,597149.7,2018-05-31,Active,305
+C00689,Aditya,Joshi,30,Female,Jaipur,Rajasthan,Salaried,2235958.53,2025-07-11,Dormant ,572
+C00690,Arjun,Iyer,77,Male,Kolkata,West Bengal,Retired,425104.55,2021-05-05,active,843
+C00691,Reyansh,Gupta,74,Other,Ahmedabad,Gujarat,Student,897809.69,2017-12-18,ACTIVE,low
+C00692,Aarav,Kumar,21,Female,Mumbai,Maharashtra,Self-employed,613249.68,2022-15-40,Closed,499
+C00693,Ishaan,Mishra,22,Other,Kolkata,West Bengal,Freelancer,681774.32,2023-01-20,active,644
+C00694,Ananya,Iyer,27,Male,Vijayawada,Andhra Pradesh,Student,2095413.35,2014-02-15,,303
+C00695,Ishaan,Chowdhury,43, FEMALE ,Bengaluru,Karnataka,Salaried,355418.94,2022-01-16,,746
+C00696,Sai,Rao,71,Other,Hyderabad,Telangana,Business,1391847.53,2018-09-07,,741
+C00697,Arjun,Naidu,28,Other,Vijayawada,Andhra Pradesh,Business,685344.69,2023-11-25,active,540
+C00698,Reyansh,Kumar,27,male,Vijayawada,Andhra Pradesh,Self-employed,734956.07,2017-06-01,ACTIVE,470
+C00699,Riya,Singh,61, FEMALE ,Guntur,Andhra Pradesh,Student,2225572.2,2015-12-13,ACTIVE,410
+C00700,Anika,Singh,51,Other,Kochi,Kerala,Freelancer,1501521.67,2016-09-17,ACTIVE,797
+C00701,Diya,Joshi,30, FEMALE ,Jaipur,Rajasthan,Freelancer,791549.08,2023-06-11,Closed,419
+C00702,Meera,Naidu,35,Male,Vijayawada,Andhra Pradesh,Salaried,"1,2,3,000",2023-05-14,ACTIVE,533
+C00703,Vivaan,Reddy,47,Other,Pune,Maharashtra,Business,953319.56,2025-05-21,Dormant ,593
+C00704,Neha,Joshi,53,Other,Bengaluru,Karnataka,Student,316413.05,2023-06-30,Closed,822
+C00705,Arjun,Das,53,,Hyderabad,Telangana,Salaried,2480429.11,2015-02-10,Active,353
+C00216,Neha,Das,72,Other,Hyderabad,Telangana,Freelancer,1205598.05,2024-12-13,Dormant,656
+C00707,Aanya,Verma,51,F,Vijayawada,Andhra Pradesh,Student,2233712.26,2016-11-04,Closed,406
+C00708,Vihaan,Singh,53,Female,Vijayawada,Andhra Pradesh,Retired,2063668.11,2021-12-23,Dormant ,551
+C00709,Reyansh,Patel,64,M,Vijayawada,Andhra Pradesh,Business,2492068.23,2017-10-02,ACTIVE,816
+C00710,Aanya,Joshi,19,male,Hyderabad,Telangana,Freelancer,751549.81,2021-12-19,Active,694
+C00711,Riya,Naidu,20,male,New Delhi,Delhi,Business,1223254.49,2017-11-14,ACTIVE,753
+C00712,Riya,Mishra,65,male,Hyderabad,Telangana,Self-employed,-25000,2025-03-11,,512
+C00713,Ira,Chowdhury,84,F,Kochi,Kerala,Student,2202915.75,2025-05-09,active,451
+C00714,Anika,Chowdhury,50,Male,Kochi,Kerala,Business,1447595.19,2018-08-23,,730
+C00715,Aadhya,Das,58,Male,Mumbai,Maharashtra,Student,188390.08,2014-02-08,ACTIVE,648
+C00716,Meera,Sharma,26,F,Jaipur,Rajasthan,Freelancer,1949982.16,2017-07-08,Closed,610
+C00717,Saanvi,Naidu,72,,Kochi,Kerala,Business,362372.63,2021-08-29,ACTIVE,656
+C00718,Sai,Joshi,68,F,Jaipur,Rajasthan,Self-employed,2425666.87,2023-05-20,Dormant,765
+C00719,Aadhya,Sharma,47,M,Kochi,Kerala,Self-employed,1061825.11,2021-09-13,,769
+unknown,Priya,Joshi,80,F,Pune,Maharashtra,Salaried,1443184.11,2020-10-20,Dormant,380
+C00721,Reyansh,Rao,0,F,Vijayawada,Andhra Pradesh,Business,2420329.65,2017-11-05,Closed,373
+C00722,Anika,Nair,28, FEMALE ,New Delhi,Delhi,Self-employed,140959.16,2017-05-07,active,490
+C00723,Vihaan,Sharma,45,male,Jaipur,Rajasthan,Salaried,2180302.85,2020-08-26,Dormant ,851
+C00724,Vihaan,Reddy,36,,Kochi,Kerala,Business,781972.66,2024-08-28,active,889
+C00725,Sai,Verma,83,Male,Kochi,Kerala,Salaried,1671317.57,2018-01-06,active,304
+C00726,Meera,Iyer,36,male,Vijayawada,Andhra Pradesh,Self-employed,2420990.37,2016-01-15,Dormant,363
+C00727,Sai,Naidu,34,M,Ahmedabad,Gujarat,Retired,1206366.15,2014-11-11,Active,670
+C00728,Diya,Iyer,56,M,Bengaluru,Karnataka,Self-employed,1625665.4,2018-06-02,active,674
+C00729,Aanya,Verma,41, FEMALE ,Kolkata,West Bengal,Student,1508918.32,2022-07-10,ACTIVE,813
+C00730,Aarav,Iyer,44,M,Mumbai,Maharashtra,Freelancer,768966.05,2022-01-03,ACTIVE,454
+C00731,Aadhya,Joshi,24, FEMALE ,Mumbai,Maharashtra,Student,"1,2,3,000",2014-08-11,active,507
+C00424,Meera,Chowdhury,50,M,Jaipur,Rajasthan,Student,2239316.08,2023-03-31,active,758
+C00733,Ira,Patel,34, FEMALE ,Ahmedabad,Gujarat,Freelancer,1709392.87,2024-02-16,Active,473
+C00734,Saanvi,Chowdhury,29,male,Vijayawada,Andhra Pradesh,Salaried,479545.61,2023-12-09,active,417
+C00735,Arjun,Sharma,74,male,Bengaluru,Karnataka,Freelancer,1348816.46,2024-08-25,Active,785
+C00736,Ishaan,Iyer,81,F,Mumbai,Maharashtra,Retired,1029077.54,2015-07-03,Active,565
+C00350,Anika,Mishra,78,F,Pune,Maharashtra,Business,2156478.05,2020-09-16,Dormant,414
+c00738,Aditya,Mishra,77,F,Kochi,Kerala,Student,837165.61,2019-08-05,active,467
+C00739,Arjun,Gupta,45,,Kolkata,West Bengal,Salaried,694578.32,2022-09-12,Dormant,491
+C00740,Aarav,Gupta,63, FEMALE ,Mumbai,Maharashtra,Self-employed,894533.2,2020-02-19,,572
+C00741,Ira,Das,48,F,Chennai,Tamil Nadu,Freelancer,1401332.95,2018-05-09,Active,614
+C00742,Diya,Kumar,35,F,Kochi,Kerala,Freelancer,1165615.89,2015-04-04,Active,406
+C00743,Aarav,Joshi,70,F,New Delhi,Delhi,Self-employed,1248591.97,2019-10-13,Closed,388
+C00744,Sai,Kumar,24,M,Chennai,Tamil Nadu,Freelancer,727607.9,2022-03-16,Closed,498
+C00745,Aarav,Patel,0,Female,Guntur,Andhra Pradesh,Salaried,2130082.38,2015-06-27,Dormant ,899
+C00746,Vivaan,Patel,-4,M,Pune,Maharashtra,Business,2117076.21,2022-10-29,Dormant,327
+C00747,Arjun,Iyer,59,male,Vijayawada,Andhra Pradesh,Salaried,1748025.16,2021-09-06,Closed,591
+C00748,Saanvi,Iyer,29,male,Ahmedabad,Gujarat,Student,1064420.66,2020-12-23,ACTIVE,876
+C00749,Sai,Kumar,40,Female,Jaipur,Rajasthan,Retired,933142.46,2019-01-08,Dormant ,609
+C00750,Diya,Sharma,75,Male,Vijayawada,Andhra Pradesh,Business,846181.83,2019-06-11,Dormant,716
+C00751,Saanvi,Kumar,24,male,Guntur,Andhra Pradesh,Self-employed,615727.87,2015-02-11,Closed,731
+C00752,Reyansh,Iyer,85,M,Hyderabad,Telangana,Student,1887402.34,2020-10-11,Closed,366
+C00753,Vihaan,Rao,44,M,Jaipur,Rajasthan,Freelancer,425707.69,2021-04-01,Closed,405
+C00754,Kavya,Rao,85,Male,Ahmedabad,Gujarat,Business,1965132.04,2022-05-13,active,438
+C00755,Arjun,Gupta,42, FEMALE ,Kolkata,West Bengal,Business,900433.96,2018-01-20,Dormant,832
+C00756,Arjun,Naidu,42,Female,Ahmedabad,Gujarat,Self-employed,541632.88,2019-10-14,,635
+C00757,Ananya,Nair,48,F,Jaipur,Rajasthan,Freelancer,412518.84,2023-03-30,Active,836
+C00758,Ira,Sharma,22, FEMALE ,Vijayawada,Andhra Pradesh,Salaried,1283638.08,2017-12-10,,882
+C00373,Aadhya,Gupta,85, FEMALE ,New Delhi,Delhi,Student,2207864.18,2021-04-15,ACTIVE,728
+C00760,Meera,Verma,33,M,Mumbai,Maharashtra,Student,186180.55,2021-01-14,Dormant ,695
+C00761,Aditya,Gupta,46,F,Ahmedabad,Gujarat,Retired,626141.23,2024-04-13,Dormant,456
+C00762,Priya,Mishra,20,Female,Mumbai,Maharashtra,Student,1864074.52,2017-05-02,Closed,600
+C00763,Saanvi,Das,18, FEMALE ,Mumbai,Maharashtra,Business,2084574.4,2020-11-28,ACTIVE,499
+C00764,Arjun,Mishra,22,Male,Guntur,Andhra Pradesh,Retired,2166184.94,2020-11-27,ACTIVE,797
+C00765,Aadhya,Das,69,,Kochi,Kerala,Retired,2408577.77,2022-07-17,Dormant ,784
+C00766,Vivaan,Verma,38,Female,Kolkata,West Bengal,Freelancer,304014.47,2022-10-03,Dormant ,773
+C00193,Saanvi,Rao,44,F,New Delhi,Delhi,Salaried,1615181.89,2020-06-18,ACTIVE,
+C00768,Aadhya,Naidu,26,Male,Hyderabad,Telangana,Salaried,1483161.05,2024-02-08,Active,732
+C00769,Ananya,Naidu,48,Male,New Delhi,Delhi,Freelancer,1037318.38,2014-03-27,Closed,453
+C00770,Arjun,Mishra,unknown,Female,Guntur,Andhra Pradesh,Business,2260138.22,2019-01-29,ACTIVE,533
+C00771,Anika,Sharma,  ,Female,New Delhi,Delhi,Retired,243545.07,2022-05-08,ACTIVE,347
+C00772,Kavya,Gupta,58,M,Ahmedabad,Gujarat,Business,1176898.99,2015-02-20,active,323
+C00773,Aadhya,Iyer,25,M,Vijayawada,Andhra Pradesh,Freelancer,1938158.45,2025-05-16,ACTIVE,788
+C00774,Arjun,Kumar,26, FEMALE ,Vijayawada,Andhra Pradesh,Freelancer,862372.91,2019-12-04,Closed,864
+C00140,Aarav,Iyer,26,F,Jaipur,Rajasthan,Salaried,1366681.0,2014-08-29,Active,403
+C00776,Neha,Sharma,56,M,Vijayawada,Andhra Pradesh,Self-employed,2450587.14,2015-01-10,active,463
+C00777,Ananya,Gupta,42,Female,Kochi,Kerala,Student,2452793.32,2020-06-21,ACTIVE,895
+C00778,Saanvi,Sharma,29,Male,Bengaluru,Karnataka,Freelancer,2423186.46,2022-11-22,Dormant,716
+C00779,Sai,Das,85,Male,Vijayawada,Andhra Pradesh,Retired,1570206.42,2019-08-21,Active,511
+C00780,Ananya,Sharma,83,M,Jaipur,Rajasthan,Business,613762.38,2014-01-19,Dormant ,396
+C00781,Aanya,Naidu,39,Other,Vijayawada,Andhra Pradesh,Student,843213.68,2020-02-26,Active,840
+C00782,Anika,Das,78,Other,Pune,Maharashtra,Self-employed,253412.9,2020-12-02,,838
+C00783,Ishaan,Verma,35,M,Guntur,Andhra Pradesh,Student,797859.77,2017-01-29,Dormant,408
+C00784,Diya,Naidu,29,Other,Hyderabad,Telangana,Student,1316362.27,2025-07-06,ACTIVE,859
+C00066,Saanvi,Reddy,52,,Vijayawada,Andhra Pradesh,Student,186821.5,2022-12-24,Closed,885
+C00786,Vihaan,Singh,62,Other,Guntur,Andhra Pradesh,Retired,2370811.78,2019-01-23,Dormant ,504
+C00787,Saanvi,Kumar,84,Other,Bengaluru,Karnataka,Student,2170960.52,2016-11-23,Active,819
+C00788,Neha,Joshi,83,Other,Hyderabad,Telangana,Self-employed,493622.14,2025-02-09,Dormant ,388
+C00789,Neha,Sharma,50,M,Hyderabad,Telangana,Freelancer,865486.36,2016-02-12,Dormant ,416
+C00790,Vihaan,Kumar,74,male,Pune,Maharashtra,Self-employed,644383.53,2021-12-29,ACTIVE,641
+C00791,Aarav,Iyer,58,Other,Pune,Maharashtra,Retired,936359.25,2014-04-26,Dormant,331
+C00792,Aditya,Naidu,43,Other,Guntur,Andhra Pradesh,Retired,398024.54,2024-08-01,active,332
+C00793,Anika,Joshi,49,Male,Pune,Maharashtra,Retired,2161103.38,2021-12-23,Closed,617
+C00794,Riya,Mishra,75, FEMALE ,New Delhi,Delhi,Retired,1855261.64,2024-04-16,,396
+C00795,Vihaan,Sharma,65,F,Vijayawada,Andhra Pradesh,Student,146682.16,2024-03-12,,309
+C00796,Ishaan,Singh,58, FEMALE ,Ahmedabad,Gujarat,Business,1890272.87,2021-03-21,,814
+C00797,Neha,Mishra,61, FEMALE ,Pune,Maharashtra,Salaried,704695.12,2018-09-07,,645
+C00798,Aarav,Das,60,Female,Pune,Maharashtra,Business,290811.08,2018-10-09,Active,464
+C00799,Sai,Chowdhury,58,,Jaipur,Rajasthan,Retired,408586.23,2021-02-02,active,810
+C00800,Saanvi,Gupta,30,,New Delhi,Delhi,Salaried,808685.14,2020-03-17,Closed,647
+C00801,Arjun,Mishra,53,Male,Ahmedabad,Gujarat,Self-employed,1130269.53,2016-06-26,Dormant ,681
+C00802,Aadhya,Rao,28,male,Kolkata,West Bengal,Business,"₹ 5,00,000",2019-01-28,ACTIVE,463
+C00803,Vivaan,Joshi,62,M,Chennai,Tamil Nadu,Student,570955.69,2018-12-01,Dormant ,533
+C00804,Riya,Kumar,66,F,Bengaluru,Karnataka,Freelancer,2443163.46,2018-09-08,active,337
+C00805,Anika,Sharma,60,,Vijayawada,Andhra Pradesh,Business,461370.79,2017-07-27,Dormant ,650
+C00806,Neha,Reddy,66,Male,Hyderabad,Telangana,Self-employed,2371683.51,2019-11-20,active,
+C00807,Ira,Gupta,18,F,Pune,Maharashtra,Salaried,468736.58,2016-06-06,Dormant ,898
+C00051,Ananya,Joshi,80,F,Kolkata,West Bengal,Self-employed,1703385.47,2019-03-08,Closed,729
+C00809,Reyansh,Mishra,36,,Ahmedabad,Gujarat,Salaried,1600803.96,2014-10-13,Dormant ,422
+C00810,Riya,Nair,45,M,New Delhi,Delhi,Retired,1909809.68,2023-01-22,,644
+C00811,Ira,Gupta,  ,F,Mumbai,Maharashtra,Business,2493672.49,2022-10-21,Dormant ,774
+C00812,Sai,Nair,21,F,Vijayawada,Andhra Pradesh,Freelancer,595783.88,2025-07-16,Active,461
+C00813,Anika,Nair,60,,Bengaluru,Karnataka,Freelancer,246219.12,2014-06-01,Dormant ,597
+C00814,Reyansh,Singh,84,M,Jaipur,Rajasthan,Business,609268.53,2020-02-24,Active,707
+C00815,Ananya,Verma,34,Male,Jaipur,Rajasthan,Self-employed,607176.4,2024-01-24,ACTIVE,612
+C00816,Saanvi,Iyer,41,,Mumbai,Maharashtra,Self-employed,1964301.58,2022-02-18,ACTIVE,458
+C00817,Sai,Joshi,36,,Hyderabad,Telangana,Retired,"₹ 5,00,000",2021-05-11,,626
+C00818,Diya,Iyer,38,Male,Ahmedabad,Gujarat,Business,2100971.75,2025-09-18,Dormant,355
+C00819,Arjun,Joshi,22,Male,Jaipur,Rajasthan,Self-employed,2494836.7,2019-09-28,Closed,734
+C00251,Priya,Naidu,71,Other,Kochi,Kerala,Freelancer,2476574.76,2015-06-05,Dormant ,575
+C00821,Vihaan,Rao,71, FEMALE ,Bengaluru,Karnataka,Salaried,314674.15,2024-07-24,active,865
+C00822,Aditya,Chowdhury,79,Male,New Delhi,Delhi,Self-employed,1090700.18,2019-03-21,active,782
+C00823,Aanya,Patel,23,M,Hyderabad,Telangana,Freelancer,819138.08,2023-01-02,,899
+C00824,Vivaan,Nair,22,male,Mumbai,Maharashtra,Student,340451.69,2021-12-16,Active,385
+C00070,Saanvi,Patel,33,M,Vijayawada,Andhra Pradesh,Retired,2189850.25,2025-07-03,Dormant ,623
+C00826,Kavya,Naidu,44,Male,Vijayawada,Andhra Pradesh,Freelancer,595539.25,2025-02-19,Active,759
+C00827,Kavya,Kumar,70,,Kochi,Kerala,Retired,2163378.57,2023-12-03,Closed,461
+C00828,Reyansh,Patel,76,Other,Hyderabad,Telangana,Retired,1686569.85,2024-04-25,Dormant ,605
+C00829,Aanya,Patel,34,Female,New Delhi,Delhi,Freelancer,1966962.38,2024-01-04,ACTIVE,492
+C00830,Anika,Chowdhury,63,male,Ahmedabad,Gujarat,Self-employed,2239752.82,2021-11-22,Dormant,861
+C00303,Arjun,Patel,26,male,Mumbai,Maharashtra,Salaried,486685.54,2024-07-17,Dormant,896
+C00832,Ishaan,Kumar,83,Male,Vijayawada,Andhra Pradesh,Self-employed,395737.94,2025-01-19,Closed,664
+C00833,Aditya,Nair,77, FEMALE ,Pune,Maharashtra,Student,469066.55,2025-04-18,Closed,719
+C00834,Aanya,Nair,64,Male,New Delhi,Delhi,Student,2061032.2,2021-08-03,ACTIVE,894
+C00835,Kavya,Chowdhury,26,,Kochi,Kerala,Retired,967027.16,2016-11-17,active,416
+C00836,Saanvi,Naidu,85, FEMALE ,Vijayawada,Andhra Pradesh,Freelancer,1479759.91,2022-03-15,active,432
+C00837,Aditya,Nair,64,F,Kolkata,West Bengal,Self-employed,509208.07,2015-03-29,Dormant ,484
+C00838,Vivaan,Das,78,,Ahmedabad,Gujarat,Salaried,553308.51,2015-12-14,Dormant ,520
+C00839,Arjun,Chowdhury,29,F,Kolkata,West Bengal,Freelancer,594373.81,2017-08-09,Active,687
+C00840,Kavya,Das,50,Female,Vijayawada,Andhra Pradesh,Self-employed,1269212.45,2019-06-26,Dormant,312
+C00841,Anika,Naidu,48,Male,New Delhi,Delhi,Salaried,1760664.81,2015-02-28,active,585
+C00842,Anika,Gupta,67,Other,Guntur,Andhra Pradesh,Student,1269257.76,2023-01-12,,646
+C00843,Ananya,Rao,58,male,Hyderabad,Telangana,Freelancer,1797544.03,2022-04-09,Dormant,403
+C00844,Vihaan,Kumar,72,,Pune,Maharashtra,Self-employed,"1,2,3,000",2019-01-09,active,664
+C00845,Aanya,Mishra,83,,Kochi,Kerala,Salaried,398244.56,2017-05-29,Active,
+C00846,Anika,Iyer,26,Female,Kochi,Kerala,Salaried,1835262.0,2025-02-19,Closed,333
+C00847,Ishaan,Naidu,43,Other,Mumbai,Maharashtra,Freelancer,1674801.45,2016-06-15,Closed,817
+C00848,Kavya,Nair,47,F,New Delhi,Delhi,Salaried,1770136.27,2023-04-29,Active,869
+C00849,Aditya,Rao,60,F,Chennai,Tamil Nadu,Business,288603.23,2019-06-03,,437
+C00850,Aarav,Rao,45,male,Guntur,Andhra Pradesh,Retired,526001.89,2014-02-16,,761
+C00851,Aanya,Iyer,60, FEMALE ,Guntur,Andhra Pradesh,Retired,2397073.03,2025-03-27,Closed,396
+C00852,Vivaan,Kumar,44,male,Ahmedabad,Gujarat,Self-employed,1965830.09,2021-05-01,Dormant ,880
+C00853,Riya,Sharma,51,M,Chennai,Tamil Nadu,Self-employed,"1,2,3,000",2018-07-23,,420
+C00854,Reyansh,Sharma,63, FEMALE ,Ahmedabad,Gujarat,Retired,2369395.94,2016-10-18,active,578
+C00855,Aadhya,Naidu,61,Female,Ahmedabad,Gujarat,Business,1765110.92,2023-11-19,Closed,424
+C00856,Saanvi,Joshi,63, FEMALE ,Bengaluru,Karnataka,Student,"1,2,3,000",2021-01-17,Active,768
+C00857,Vivaan,Rao,42,Other,Jaipur,Rajasthan,Salaried,2483712.9,2021-04-29,Dormant ,373
+C00858,Ira,Verma,40,Other,Hyderabad,Telangana,Retired,500496.83,2020-02-03,active,730
+C00859,Diya,Gupta,59, FEMALE ,New Delhi,Delhi,Self-employed,2048906.87,2020-08-07,Active,774
+C00860,Sai,Joshi,66,F,New Delhi,Delhi,Student,1681264.56,2023-08-13,active,718
+C00861,Reyansh,Mishra,67,male,Kochi,Kerala,Retired,249458.43,2019-06-20,Active,408
+C00862,Diya,Chowdhury,74,male,Vijayawada,Andhra Pradesh,Student,586685.95,2025-06-30,,504
+C00863,Vivaan,Singh,37,F,New Delhi,Delhi,Self-employed,307437.83,2025-10-10,Dormant ,636
+C00864,Ananya,Das,41,male,Kochi,Kerala,Business,2369549.91,2025-05-27,,1200
+C00865,Vivaan,Nair,50,M,Jaipur,Rajasthan,Student,1712896.73,2017-07-21,Dormant ,353
+C00866,Diya,Iyer,30,,Vijayawada,Andhra Pradesh,Student,1032898.89,2018-12-12,Dormant,643
+C00867,Aadhya,Rao,32,,Kochi,Kerala,Salaried,2420451.62,2021-02-03,Active,682
+C00868,Kavya,Das,76,Other,Pune,Maharashtra,Self-employed,-25000,2015-09-11,,741
+C00869,Neha,Kumar,38,male,Vijayawada,Andhra Pradesh,Self-employed,718292.54,2020-11-19,active,401
+C00691,Reyansh,Gupta,74,Other,Ahmedabad,Gujarat,Student,897809.69,2017-12-18,ACTIVE,low
+c00871,Aarav,Singh,60,male,Kochi,Kerala,Retired,2171768.67,2021-11-01,Active,654
+C00872,Diya,Nair,47,Male,Hyderabad,Telangana,Self-employed,1047898.23,2014-10-17,,384
+C00873,Aadhya,Gupta,31, FEMALE ,Hyderabad,Telangana,Self-employed,584541.74,2014-12-29,active,689
+C00874,Aadhya,Naidu,80,F,Guntur,Andhra Pradesh,Retired,839588.95,2015-02-13,active,491
+C00875,Vihaan,Mishra,64,,Guntur,Andhra Pradesh,Self-employed,717002.37,2024-11-06,active,507
+C00876,Reyansh,Iyer,38,Female,Jaipur,Rajasthan,Salaried,830885.68,2017-04-13,Dormant,355
+C00153,Ananya,Singh,55, FEMALE ,New Delhi,Delhi,Freelancer,592395.46,2023-11-27,Active,770
+C00878,Riya,Das,68,,Vijayawada,Andhra Pradesh,Freelancer,2132569.71,2019-09-12,active,740
+C00879,Aditya,Naidu,52,Male,Jaipur,Rajasthan,Student,750575.55,2020-12-07,ACTIVE,466
+C00880,Priya,Mishra,20,M,Vijayawada,Andhra Pradesh,Freelancer,2151719.43,2022-08-16,Dormant ,868
+C00881,Ishaan,Naidu,72, FEMALE ,Pune,Maharashtra,Self-employed,1412522.72,31/13/2021,Dormant,794
+C00882,Kavya,Das,27,Male,Mumbai,Maharashtra,Freelancer,2444382.52,2020-06-05,Closed,563
+C00625,Vihaan,Gupta,53,,Mumbai,Maharashtra,Student,452225.49,2018-07-25,active,606
+ ,Saanvi,Mishra,41, FEMALE ,Kochi,Kerala,Business,320768.86,2018-06-02,Dormant ,772
+C00885,Priya,Iyer,50, FEMALE ,New Delhi,Delhi,Freelancer,1178870.47,2018-04-23,Closed,362
+C00886,Ira,Mishra,66,male,Jaipur,Rajasthan,Business,1231884.83,2014-07-14,Active,890
+C00887,Vivaan,Das,31,M,New Delhi,Delhi,Freelancer,949325.43,2015-04-28,active,307
+C00888,Reyansh,Verma,67,male,Vijayawada,Andhra Pradesh,Self-employed,1445032.33,2024-08-31,Dormant,752
+C00889,Reyansh,Iyer,78,Female,Vijayawada,Andhra Pradesh,Salaried,407886.04,2014-11-19,active,636
+C00890,Aarav,Chowdhury,76,F,Pune,Maharashtra,Business,481524.38,2016-06-21,ACTIVE,328
+C00891,Neha,Singh,33,M,Kolkata,West Bengal,Student,2108170.49,2024-03-15,active,487
+C00892,Kavya,Verma,70,F,Vijayawada,Andhra Pradesh,Student,264777.05,2015-08-06,Closed,692
+C00893,Sai,Joshi,37,F,New Delhi,Delhi,Business,1220806.74,2017-05-07,ACTIVE,337
+C00894,Priya,Chowdhury,31,Other,Ahmedabad,Gujarat,Freelancer,2457895.18,2025-09-27,Dormant ,343
+C00895,Ananya,Rao,19,Female,Chennai,Tamil Nadu,Retired,935052.24,2020-02-22,Active,457
+C00896,Meera,Verma,24,Male,Hyderabad,Telangana,Freelancer,1926422.33,31/13/2021,ACTIVE,-50
+C00897,Sai,Kumar,52, FEMALE ,Bengaluru,Karnataka,Business,533925.76,2019-04-15,Dormant,645
+C00898,Meera,Iyer,37,,Kochi,Kerala,Salaried,628774.43,2016-12-04,Closed,428
+C00899,Aditya,Gupta,75,male,Vijayawada,Andhra Pradesh,Freelancer,1246422.0,2018-03-08,Dormant,449
+C00900,Riya,Mishra,75,male,New Delhi,Delhi,Student,1026745.75,2025-01-21,Dormant ,475
+C00901,Sai,Joshi,82,male,Vijayawada,Andhra Pradesh,Self-employed,1929095.16,2020-05-20,Dormant ,897
+C00902,Aditya,Joshi,28,,Guntur,Andhra Pradesh,Freelancer,1909786.22,2018-05-08,Closed,1200
+C00903,Kavya,Naidu,53,F,Ahmedabad,Gujarat,Student,1046480.91,2017-03-09,ACTIVE,685
+C00904,Priya,Patel,84,Other,Ahmedabad,Gujarat,Self-employed,838614.15,2016-06-01,ACTIVE,884
+C00905,Ananya,Gupta,31,F,New Delhi,Delhi,Salaried,940487.83,2015-02-09,,558
+C00906,Arjun,Verma,43,Other,Hyderabad,Telangana,Student,939366.72,2019-11-18,active,701
+C00907,Aadhya,Rao,23,Other,Kolkata,West Bengal,Student,2480009.5,2014-06-22,,766
+C00908,Reyansh,Das,33,M,Kolkata,West Bengal,Salaried,-25000,2021-10-13,Active,600
+C00909,Anika,Naidu,33,Male,Guntur,Andhra Pradesh,Retired,1861482.98,2017-04-24,Dormant ,399
+C00910,Kavya,Rao,71,F,Hyderabad,Telangana,Freelancer,1832047.79,2021-02-12,,831
+C00911,Arjun,Kumar,50, FEMALE ,Ahmedabad,Gujarat,Freelancer,1115826.15,2014-09-02,ACTIVE,730
+C00912,Ananya,Verma,21,,Chennai,Tamil Nadu,Salaried,2143411.34,2022-15-40,active,390
+C00913,Riya,Iyer,63,,Kolkata,West Bengal,Student,2282637.02,2023-07-02,Closed,318
+C00914,Neha,Gupta,67,M,Kolkata,West Bengal,Retired,1921451.57,2025-07-11,active,417
+C00915,Riya,Kumar,71,Male,Pune,Maharashtra,Business,564650.1,2023-01-11,ACTIVE,660
+C00916,Ishaan,Das,20,Male,Chennai,Tamil Nadu,Salaried,2097494.53,31/13/2021,Active,799
+C00917,Ira,Sharma,24,F,Vijayawada,Andhra Pradesh,Self-employed,2272171.68,2017-04-04,,566
+C00918,Reyansh,Sharma,61,,Guntur,Andhra Pradesh,Student,1372564.03,2016-04-07,Active,308
+C00919,Saanvi,Das,unknown, FEMALE ,Kolkata,West Bengal,Salaried,797239.32,2023-11-09,active,518
+C00920,Arjun,Gupta,62,F,Ahmedabad,Gujarat,Student,1135272.08,2019-02-07,Dormant ,533
+C00921,Ishaan,Patel,62,male,New Delhi,Delhi,Retired,641519.43,2015-10-11,,815
+C00922,Aadhya,Rao,60, FEMALE ,Chennai,Tamil Nadu,Freelancer,1655502.2,2018-09-03,Active,375
+C00923,Reyansh,Rao,22,,Kolkata,West Bengal,Student,1030567.05,2014-10-21,Dormant,479
+C00924,Saanvi,Iyer,67,F,Pune,Maharashtra,Self-employed,1041804.93,2023-01-24,Dormant ,481
+C00925,Diya,Sharma,46,,Mumbai,Maharashtra,Student,2005405.25,2017-05-30,,872
+C00352,Anika,Kumar,42,,Jaipur,Rajasthan,Freelancer,1391483.72,2020-12-17,active,701
+C00927,Meera,Joshi,24,F,Jaipur,Rajasthan,Retired,2317136.29,2025-06-28,ACTIVE,329
+C00928,Vivaan,Patel,85, FEMALE ,Jaipur,Rajasthan,Business,1898266.05,2021-04-06,Active,325
+C00929,Ira,Kumar,67,M,Kochi,Kerala,Retired,"₹ 5,00,000",2014-02-10,Active,863
+C00386,Kavya,Mishra,85,male,New Delhi,Delhi,Business,470923.33,2014-04-22,ACTIVE,458
+C00931,Riya,Mishra,51,male,Kochi,Kerala,Salaried,816376.62,31/13/2021,active,719
+C00932,Ishaan,Kumar,62,,Bengaluru,Karnataka,Salaried,730279.35,2018-12-03,ACTIVE,611
+C00933,Ishaan,Reddy,40,Other,Pune,Maharashtra,Freelancer,475400.52,2023-12-07,Closed,641
+C00934,Aadhya,Singh,47,Other,New Delhi,Delhi,Student,1310639.2,2018-11-03,Dormant,347
+C00935,Priya,Sharma,56,Male,New Delhi,Delhi,Salaried,1584327.13,2015-02-13,,428
+C00936,Ira,Kumar,67, FEMALE ,Guntur,Andhra Pradesh,Business,2036259.59,2021-01-21,,423
+C00937,Arjun,Rao,24,male,Chennai,Tamil Nadu,Retired,1672247.68,2015-08-23,Closed,599
+C00938,Meera,Das,47,Other,Kolkata,West Bengal,Salaried,2130799.84,31/13/2021,Dormant ,795
+C00939,Aditya,Reddy,23,M,Guntur,Andhra Pradesh,Salaried,326281.56,2024-05-24,ACTIVE,699
+C00940,Aadhya,Singh,61,M,Pune,Maharashtra,Freelancer,1040540.74,2016-10-18,,567
+C00941,Ananya,Iyer,78,male,Pune,Maharashtra,Self-employed,2326123.47,2022-01-31,Dormant ,453
+C00942,Vivaan,Gupta,60,Male,Vijayawada,Andhra Pradesh,Student,2310500.93,2016-09-29,Dormant,331
+C00943,Riya,Singh,27,Other,New Delhi,Delhi,Student,160195.98,2016-04-14,active,309
+C00944,Riya,Patel,60,,Hyderabad,Telangana,Business,167569.52,2016-04-29,Active,895
+C00945,Ira,Rao,68,F,New Delhi,Delhi,Retired,697673.48,2024-09-29,Dormant,663
+C00946,Vivaan,Kumar,58,Male,Kochi,Kerala,Self-employed,1842348.22,2014-06-16,Dormant ,512
+C00947,Aarav,Das,42,F,Pune,Maharashtra,Business,961943.77,2025-04-23,ACTIVE,672
+C00948,Vihaan,Joshi,59,F,Mumbai,Maharashtra,Self-employed,1565132.11,2017-07-20,ACTIVE,717
+C00949,Sai,Joshi,62, FEMALE ,New Delhi,Delhi,Student,2018912.96,2019-11-06,Closed,786
+C00950,Saanvi,Iyer,41, FEMALE ,New Delhi,Delhi,Freelancer,2335121.21,2019-05-30,Active,307
+C00951,Meera,Singh,31,male,Hyderabad,Telangana,Salaried,1869853.24,2022-01-06,Dormant ,476
+C00952,Kavya,Verma,49,M,Vijayawada,Andhra Pradesh,Freelancer,972991.72,2022-11-06,,838
+C00953,Diya,Iyer,42,Other,Pune,Maharashtra,Self-employed,1115949.6,2017-05-18,ACTIVE,466
+C00954,Diya,Nair,84,Male,Pune,Maharashtra,Student,572972.1,2022-11-15,Closed,793
+C00955,Aarav,Patel,30,male,Kochi,Kerala,Self-employed,1771826.94,2024-12-10,Dormant,714
+C00956,Sai,Chowdhury,27,F,Kolkata,West Bengal,Business,299749.9,2021-09-20,Closed,588
+C00957,Aarav,Iyer,64,male,Kolkata,West Bengal,Freelancer,1197570.12,2023-01-19,,652
+C00958,Meera,Gupta,41,F,Hyderabad,Telangana,Business,140153.94,2014-04-16,active,709
+C00959,Diya,Naidu,42,,New Delhi,Delhi,Self-employed,1423003.83,2024-02-05,Dormant ,452
+C00960,Saanvi,Mishra,51,Female,Chennai,Tamil Nadu,Student,1220616.51,2016-10-13,active,781
+C00961,Aadhya,Naidu,0,M,Jaipur,Rajasthan,Salaried,1157912.49,2014-04-15,Active,849
+C00962,Meera,Patel,32,male,Kolkata,West Bengal,Freelancer,548126.34,2017-12-31,active,723
+C00963,Reyansh,Das,36, FEMALE ,Kochi,Kerala,Business,1667050.7,2015-04-26,Active,587
+C00964,Priya,Joshi,29,M,New Delhi,Delhi,Retired,1159560.57,2025-06-18,Closed,850
+C00965,Neha,Mishra,81,male,Mumbai,Maharashtra,Self-employed,862437.4,2018-06-18,Dormant,761
+C00966,Anika,Mishra,42,Other,Kolkata,West Bengal,Salaried,889436.24,2017-05-05,Dormant,441
+C00967,Ira,Sharma,60,M,Guntur,Andhra Pradesh,Retired,1053229.8,2019-08-18,Dormant ,738
+C00968,Vihaan,Das,46,Male,Kolkata,West Bengal,Self-employed,2260202.42,2024-05-17,active,639
+C00969,Sai,Singh,47,male,Mumbai,Maharashtra,Retired,2015863.09,2014-10-04,Active,476
+C00970,Ananya,Nair,75,Other,Kolkata,West Bengal,Retired,189321.17,2021-11-29,Active,402
+C00365,Riya,Patel,85, FEMALE ,Hyderabad,Telangana,Business,2421772.77,2020-04-04,Dormant,723
+C00972,Aadhya,Nair,61,F,Mumbai,Maharashtra,Retired,1166424.89,2017-09-07,Dormant,512
+C00973,Kavya,Reddy,68, FEMALE ,Ahmedabad,Gujarat,Student,407030.86,2021-07-19,Dormant,806
+C00974,Aanya,Reddy,22,Female,Guntur,Andhra Pradesh,Freelancer,529310.54,2017-07-06,Dormant ,830
+C00975,Ananya,Kumar,41,Male,Mumbai,Maharashtra,Freelancer,2342949.11,2017-10-02,active,312
+C00976,Diya,Nair,22, FEMALE ,Mumbai,Maharashtra,Self-employed,1214750.4,2018-06-13,ACTIVE,527
+C00568,Ira,Patel,24, FEMALE ,Guntur,Andhra Pradesh,Retired,1165795.13,2014-07-19,Active,344
+C00978,Aarav,Singh,61,Other,Ahmedabad,Gujarat,Business,2323241.09,2025-06-01,Closed,306
+C00979,Vihaan,Rao,73,Female,Jaipur,Rajasthan,Student,588939.19,2017-02-20,Active,426
+C00980,Ira,Nair,28,M,Pune,Maharashtra,Business,232851.65,2014-06-29,ACTIVE,763
+C00981,Ira,Patel,51,,Ahmedabad,Gujarat,Salaried,1195039.59,2022-03-10,,399
+C00982,Anika,Mishra,19,male,Mumbai,Maharashtra,Freelancer,2044912.26,2024-04-19,Dormant ,378
+C00983,Ananya,Das,77,F,Vijayawada,Andhra Pradesh,Salaried,1657074.64,2016-08-14,Active,654
+C00984,Aadhya,Nair,38,Female,New Delhi,Delhi,Retired,1389871.46,2020-08-26,Active,424
+C00985,Ananya,Naidu,85,Female,Bengaluru,Karnataka,Freelancer,1208040.28,2024-03-01,active,664
+C00986,Saanvi,Chowdhury,80,male,Kolkata,West Bengal,Student,834682.86,2017-11-01,active,307
+C00082,Riya,Chowdhury,69,M,Kochi,Kerala,Student,811429.28,2021-01-05,Active,447
+C00988,Sai,Singh,31, FEMALE ,Guntur,Andhra Pradesh,Salaried,1869404.69,2016-06-26,ACTIVE,304
+C00045,Diya,Sharma,62,,Pune,Maharashtra,Business,1377467.26,2020-12-02,ACTIVE,367
+C00990,Diya,Patel,23, FEMALE ,Pune,Maharashtra,Retired,2103351.75,2019-10-11,Dormant ,881
+C00991,Arjun,Iyer,150, FEMALE ,New Delhi,Delhi,Business,N/A,2015-11-17,,789
+C00992,Aanya,Rao,48, FEMALE ,Mumbai,Maharashtra,Salaried,1464321.44,2022-06-12,Active,830
+C00993,Arjun,Iyer,47,,Kolkata,West Bengal,Business,2214862.61,2016-10-21,Closed,687
+C00994,Neha,Naidu,29,Male,Ahmedabad,Gujarat,Business,2009863.73,2016-08-25,ACTIVE,626
+C00995,Kavya,Nair,41,,Hyderabad,Telangana,Self-employed,2122260.06,2023-03-08,Dormant ,500
+C00996,Priya,Kumar,30,F,Jaipur,Rajasthan,Self-employed,2210260.09,2015-08-10,Active,872
+C00997,Aditya,Nair,27,Male,Chennai,Tamil Nadu,Self-employed,2465530.08,2020-07-06,active,419
+C00998,Aanya,Joshi,29,Male,Jaipur,Rajasthan,Self-employed,1747545.09,2016-05-03,Dormant ,397
+C00999,Neha,Gupta,46, FEMALE ,Ahmedabad,Gujarat,Retired,633302.49,2021-09-24,Closed,648
+C01000,Ananya,Patel,79,Female,Hyderabad,Telangana,Self-employed,1071129.01,2019-08-12,Dormant ,581
